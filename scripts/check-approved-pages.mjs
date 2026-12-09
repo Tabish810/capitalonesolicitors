@@ -4,6 +4,7 @@ import {spawn} from 'node:child_process';
 import {chromium} from '@playwright/test';
 
 const normalise=text=>text.replace(/\s+/g,' ').trim();
+fs.mkdirSync('audit/screenshots',{recursive:true});
 const report={checked:'2026-12-09',sourceChecks:[],viewportChecks:[],failures:[]};
 for(const slug of ['privacy-policy','about-us']){
  const $=cheerio.load(fs.readFileSync(`audit/approved-source-pages/${slug}.html`,'utf8'));

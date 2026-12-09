@@ -2,6 +2,7 @@ import {chromium} from '@playwright/test';
 import fs from 'node:fs';
 
 const base=process.env.PREVIEW_URL||'http://localhost:3100';
+fs.mkdirSync('audit/screenshots',{recursive:true});
 const titles=['Immigration & Expired Visas','Domestic Abuse & Legal Protection','Divorce & Separation','Spouse & Partner Visas','Child Arrangements & Custody'];
 const browser=await chromium.launch({channel:'chrome',headless:true});
 const failures=[];const checks=[];

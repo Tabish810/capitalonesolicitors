@@ -1,0 +1,130 @@
+{
+  "checked": "2026-12-09",
+  "authorizedBy": "User requested checked deletion of extra website folders",
+  "method": "Windows Recycle Bin; recoverable removal",
+  "checks": [
+    "All 46 source documents are preserved in audit/source-documents.json without errors",
+    "All 467 crawl snapshots exactly match entries in audit/existing-url-inventory.json",
+    "All public images and font binaries are referenced by exported HTML or CSS",
+    "Font licence files retained",
+    "Running development server and its dependency/build folders retained",
+    "Approval records, SEO redirect rules and active checks retained",
+    "Every target resolved within the workspace; reparse points rejected"
+  ],
+  "removed": [
+    {
+      "relativePath": "familycases",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\familycases",
+      "type": "folder",
+      "files": 17,
+      "bytes": 192778
+    },
+    {
+      "relativePath": "fwarticles",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\fwarticles",
+      "type": "folder",
+      "files": 9,
+      "bytes": 103422
+    },
+    {
+      "relativePath": "fwblogs",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\fwblogs",
+      "type": "folder",
+      "files": 8,
+      "bytes": 78662
+    },
+    {
+      "relativePath": "fwforwebsite",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\fwforwebsite",
+      "type": "folder",
+      "files": 12,
+      "bytes": 122062
+    },
+    {
+      "relativePath": "audit/existing",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\audit\\existing",
+      "type": "folder",
+      "files": 467,
+      "bytes": 9233005
+    },
+    {
+      "relativePath": "audit/source-images",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\audit\\source-images",
+      "type": "folder",
+      "files": 2,
+      "bytes": 658073
+    },
+    {
+      "relativePath": "audit/lighthouse",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\audit\\lighthouse",
+      "type": "folder",
+      "files": 6,
+      "bytes": 4422599
+    },
+    {
+      "relativePath": "audit/screenshots",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\audit\\screenshots",
+      "type": "folder",
+      "files": 11,
+      "bytes": 7363279
+    },
+    {
+      "relativePath": "scripts/audit-content.mjs",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\scripts\\audit-content.mjs",
+      "type": "file",
+      "files": 1,
+      "bytes": 2027
+    },
+    {
+      "relativePath": "scripts/prepare-images.mjs",
+      "resolvedPath": "D:\\Office\\voice_\\capitalone\\scripts\\prepare-images.mjs",
+      "type": "file",
+      "files": 1,
+      "bytes": 322
+    }
+  ],
+  "bytesRemoved": 22176229,
+  "validation": {
+    "typescript": "passed",
+    "staticExportPages": 122,
+    "localLinksChecked": 13729,
+    "staticExportFailures": 0,
+    "requiredServicePages": 59,
+    "requiredServiceFailures": 0,
+    "targetedPdfKeywordsRendered": 10,
+    "runningWebsite": [
+      {
+        "route": "/",
+        "status": 200
+      },
+      {
+        "route": "/about-us/",
+        "status": 200
+      },
+      {
+        "route": "/privacy-policy/",
+        "status": 200
+      },
+      {
+        "route": "/blog/",
+        "status": 200
+      },
+      {
+        "route": "/spouse-visa-solicitors/",
+        "status": 200
+      },
+      {
+        "route": "/logo.png",
+        "status": 200
+      },
+      {
+        "route": "/images/london-640.webp",
+        "status": 200
+      },
+      {
+        "route": "/fonts/manrope.woff2",
+        "status": 200
+      }
+    ]
+  }
+}

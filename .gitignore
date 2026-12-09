@@ -2,7 +2,10 @@ node_modules/
 .next/
 out/
 *.tsbuildinfo
-audit/lighthouse/*.html
+audit/lighthouse/
+audit/screenshots/
+audit/existing/
+audit/source-images/
 public/images/*-source.jpg
 .env*
 !.env.example
