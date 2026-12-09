@@ -1,0 +1,8 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+audit/lighthouse/*.html
+public/images/*-source.jpg
+.env*
+!.env.example

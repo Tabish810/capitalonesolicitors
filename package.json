@@ -1,0 +1,40 @@
+{
+  "name": "capital-one-solicitors",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0",
+    "build": "next build",
+    "start": "node scripts/serve.mjs",
+    "check": "tsc --noEmit",
+    "audit:content": "node scripts/audit-content.mjs",
+    "audit:site": "node scripts/check-export.mjs",
+    "audit:browser": "node scripts/check-browser.mjs",
+    "audit:redirects": "node scripts/check-redirects.mjs",
+    "audit:lighthouse": "node scripts/lighthouse.mjs",
+    "launch:check": "node scripts/check-launch.mjs",
+    "audit:services": "node scripts/check-requested-services.mjs",
+    "audit:homepage": "node scripts/check-homepage.mjs",
+    "audit:keywords": "node scripts/check-rendered-keywords.mjs",
+    "audit:approved-pages": "node scripts/check-approved-pages.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "next": "^16.0.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "adm-zip": "^0.6.1",
+    "cheerio": "^1.1.2",
+    "lighthouse": "^13.7.0",
+    "pdfjs-dist": "^6.5.438",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.0"
+  },
+  "type": "module"
+}

@@ -1,0 +1,104 @@
+{
+  "status": "DEVELOPMENT COMPLETE — NOT APPROVED FOR LAUNCH",
+  "checked": "2026-12-09",
+  "requiredApprovals": [
+    {
+      "id": "fees",
+      "approved": false,
+      "required": "Actual charging basis, fees or appropriate ranges, VAT treatment, disbursements, inclusions, exclusions, stages, likely timescales and staff/supervisor qualifications for applicable services. The historic website is not treated as current client approval."
+    },
+    {
+      "id": "complaints",
+      "approved": false,
+      "required": "Current firm complaints policy, named recipient, contacts, acknowledgement and response arrangements, escalation route and approved Legal Ombudsman/SRA wording. The existing page contains older Ombudsman limits; do not copy those limits."
+    },
+    {
+      "id": "statistics",
+      "approved": false,
+      "required": "Evidence for successful case totals, clients assisted, experience and outcomes. No numerical success statistics are displayed. Either approve documented metrics or explicitly approve launch without numerical claims."
+    },
+    {
+      "id": "reviews",
+      "approved": false,
+      "required": "Current original review source, rating, count, check date and permission for any selected testimonial. The existing site displays 87 reviews; this alone does not verify a current rating. No stars, numeric count or testimonials are displayed in the new build."
+    },
+    {
+      "id": "legal-review",
+      "approved": false,
+      "required": "Solicitor approval of remaining draft services, location pages, articles, complaints and pricing. Confirm authors/reviewers and publication dates where applicable. The existing Privacy Policy and About Us copy have been separately approved by the client."
+    },
+    {
+      "id": "contact-details",
+      "approved": false,
+      "required": "Confirm info@capitalonesolicitors.co.uk as the enquiry mailbox and +44 7577 002478 as the firm's WhatsApp number. Both are client-supplied. The current website uses different older contact details; the SRA landline 01753 382782 is verified."
+    },
+    {
+      "id": "wills-scope",
+      "approved": false,
+      "required": "Confirm actual wills and probate work offered and required pricing disclosure. No unverified specialist subservices have been added."
+    },
+    {
+      "id": "sra-badge",
+      "approved": false,
+      "required": "Provide and validate the authorised SRA digital badge integration, then review its impact on privacy, cookies and performance. A register link is present but does not replace the badge."
+    },
+    {
+      "id": "privacy",
+      "approved": true,
+      "required": "Privacy Policy copied from the existing firm website, explicitly approved by the client in this conversation.",
+      "sourceUrl": "https://capitalonesolicitors.co.uk/privacy-policy/",
+      "approvedOn": "2026-12-09"
+    },
+    {
+      "id": "migration",
+      "approved": false,
+      "required": "Review the complete old URL inventory, proposed 301 map and unresolved URLs. Decide which older content outside the supplied scope to retain, migrate or retire. Verify redirects and genuine 404/410 responses at the actual host before changing the existing domain."
+    },
+    {
+      "id": "search-console",
+      "approved": false,
+      "required": "Client-owned Google Search Console and Bing verification tokens, existing traffic/backlink evidence and post-launch sitemap submission. Tokens can be set at build time; no invented identifiers are present."
+    },
+    {
+      "id": "corporate-wording",
+      "approved": false,
+      "required": "Approve corporate wording and recheck Companies House and SRA immediately before launch. Confirm service areas, staff biographies and any meeting arrangements."
+    },
+    {
+      "id": "source-ambiguity",
+      "approved": false,
+      "required": "The file Immigration solicitor in London.odt names London in its filename, Slough in its heading and Windsor in its body. Confirm intended location; the Windsor body is represented without asserting a separate London office."
+    },
+    {
+      "id": "about-us-content",
+      "approved": true,
+      "required": "About Us copy from the existing firm website, explicitly approved by the client in this conversation. Hayes is identified as a virtual office.",
+      "sourceUrl": "https://capitalonesolicitors.co.uk/about-us/",
+      "approvedOn": "2026-12-09"
+    }
+  ],
+  "successStatistics": {
+    "successfulCases": null,
+    "clientsAssisted": null,
+    "yearsOfExperience": null,
+    "successfulOutcomes": null
+  },
+  "pricingDraft": {
+    "chargingBasis": null,
+    "fees": null,
+    "vat": null,
+    "disbursements": null,
+    "includedWork": null,
+    "excludedWork": null,
+    "stageTimescales": null,
+    "feeEarnerQualifications": null
+  },
+  "complaintsDraft": {
+    "recipient": null,
+    "contact": null,
+    "acknowledgement": null,
+    "responseProcess": null,
+    "escalation": null
+  },
+  "publishingInstruction": "Do not remove noindex, publish or replace the existing website until the required content, migration and regulatory approvals have been completed. Statistics/reviews may be omitted only with explicit client approval."
+}

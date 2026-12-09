@@ -1,0 +1,70 @@
+PAGE 1
+East London Solicitors Website
+SEO keyword research report | Updated to include top-of-page bid ranges
+Main keyword | Local intent | Commercial terms
+solicitors | solicitors near me | Service keywords
+100–1K searches/month | 10–100 searches/month | Prioritise real services
+Low Ads competition | PKR 592–2,142 bid range | and enquiry intent
+1. Executive summary
+The supplied East London-targeted Keyword Planner export shows “solicitors” as the broadest keyword, with 100–1K average
+monthly searches. Most specific legal-service phrases have 10–100 searches per month. These lower-volume phrases can still be
+valuable because they describe a particular legal need and may attract more relevant enquiries.
+Build the homepage around the firm’s overall solicitor offering and create focused service pages for the legal work the firm actually
+handles. Use local East London references naturally and make it straightforward for visitors to call or request a consultation.
+2. Priority service keywords and bid ranges
+The following figures are copied from the supplied Keyword Planner data. The listed search-volume range is 10–100 per month for
+each of these terms.
+Keyword |   | Avg. monthly searches |   | Top-of-page bid range (PKR)
+Personal injury solicitor |   | 10–100 |   | 10,417–18,366
+No win no fee solicitors |   | 10–100 |   | 3,102–14,454
+Medical negligence solicitors |   | 10–100 |   | 3,402–9,636
+Family lawyer near me |   | 10–100 |   | 4,354–14,551
+Divorce solicitors |   | 10–100 |   | 1,223–25,603
+Conveyancing solicitors |   | 10–100 |   | 4,008–6,938
+Employment solicitors |   | 10–100 |   | 1,907–7,911
+How to use this table: |   | Treat higher bid ranges as a signal that advertisers may be willing to pay more for clicks on those searches.
+This can help identify commercially important services, but it does not prove that the terms will produce profitable leads or rank
+easily in organic search.
+3. Additional keyword targets from the report
+Page / topic |   | Keyword examples |   | Reported volume
+Homepage / local |   | solicitors; solicitors near me |   | 100–1K; 10–100
+Family law |   | family law solicitors; family solicitors near me |   | 10–100
+Divorce |   | divorce solicitors near me |   | 10–100
+Conveyancing |   | conveyancing solicitors near me; conveyancing quotes |   | 10–100
+Employment |   | employment law solicitors; employment lawyers near me |   | 10–100
+Criminal law |   | criminal solicitors; criminal solicitors near me |   | 10–100
+Immigration |   | immigration lawyer near me; legal aid immigration solicitors |   | 10–100
+Wills & probate |   | wills and probate solicitors |   | 10–100
+East London Solicitors | SEO Keyword Report (Updated) |   | Page 1
+
+PAGE 2
+Page / topic |   | Keyword examples |   | Reported volume
+Injury / negligence |   | medical negligence solicitors; no win no fee |   | 10–100
+4. Suggested website structure
+Page |   | SEO focus and content
+Home |   | Solicitors in East London; firm overview, location, credentials, service links and clear contact op
+Personal injury |   | Personal injury solicitor; explain claim types, assessment process and enquiry steps, if offered.
+Family law / divorce |   | Separate focused pages for family law and divorce if both are distinct services.
+Medical negligence |   | Medical negligence solicitors; explain the firm’s actual case scope and how an enquiry is asses
+Conveyancing |   | Conveyancing solicitors; buying/selling property, quote requests and process.
+Employment law |   | Employment solicitors; outline workplace matters the firm advises on.
+Other services |   | Criminal, immigration, wills and probate only where the firm genuinely provides those services.
+Contact / locations |   | Accurate office address, phone, hours, map, enquiry form and areas served.
+5. SEO implementation priorities
+• |   | One primary topic per page: |   | avoid targeting every legal service on the homepage.
+• |   | Useful service content: |   | explain who the service is for, what the firm handles, the process, likely next steps and how to contact
+the firm.
+• |   | Local signals: |   | use East London and the genuine boroughs/neighbourhoods served. Do not create thin location pages without
+real local relevance.
+• |   | Trust and compliance: |   | display accurate solicitor details, qualifications, regulatory information, clear fees information where
+applicable and genuine testimonials.
+• |   | Measure leads: |   | track calls, contact forms and consultation requests as well as organic traffic and rankings.
+6. Important notes
+Keyword Planner volumes are ranges, not exact counts. Google Ads competition is not an organic SEO difficulty score.
+Top-of-page bid ranges are estimates, not guaranteed click prices, SEO values or evidence of lead profitability. The supplied export
+displays PKR; confirm the Ads account’s currency and targeting settings before using these figures for UK campaign budgeting.
+The export does not confirm search volumes for individual East London neighbourhoods; research those separately.
+Conclusion: |   | Use the seven bid-range keywords as commercial-priority signals alongside search volume, service relevance and
+the firm’s ability to convert enquiries. Publish a page only for a service the firm genuinely offers.
+Source: User-provided Google Keyword Planner export targeting East London.
+East London Solicitors | SEO Keyword Report (Updated) |   | Page 2

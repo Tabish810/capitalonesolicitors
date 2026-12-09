@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "path": "/blog/",
+      "articles": 7,
+      "overflow": false
+    },
+    {
+      "width": 768,
+      "path": "/blog/",
+      "articles": 7,
+      "overflow": false
+    },
+    {
+      "width": 1060,
+      "path": "/blog/",
+      "articles": 7,
+      "overflow": false
+    },
+    {
+      "width": 1100,
+      "path": "/blog/",
+      "articles": 7,
+      "overflow": false
+    },
+    {
+      "width": 1440,
+      "path": "/blog/",
+      "articles": 7,
+      "overflow": false
+    }
+  ],
+  "articlePages": 7,
+  "failures": []
+}

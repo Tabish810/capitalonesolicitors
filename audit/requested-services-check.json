@@ -1,0 +1,505 @@
+{
+  "checked": "2026-12-09",
+  "requestedEntries": 61,
+  "distinctPages": 59,
+  "mainHeaderItems": [
+    "Immigration",
+    "Family",
+    "Civil Litigation",
+    "Wills & Probate",
+    "Areas We Serve",
+    "Blogs"
+  ],
+  "availableServices": 63,
+  "failures": [],
+  "rows": [
+    {
+      "area": "Immigration",
+      "requestedService": "Visitor visas",
+      "url": "/uk-visitor-visa-applications/",
+      "inHeader": true,
+      "words": 425,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Spousal visas applications in-country and outside the UK",
+      "url": "/spouse-visa-solicitors/",
+      "inHeader": true,
+      "words": 421,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Visa extensions inside the UK",
+      "url": "/uk-visa-extensions/",
+      "inHeader": true,
+      "words": 419,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Settlement / indefinite leave to remain",
+      "url": "/indefinite-leave-to-remain/",
+      "inHeader": true,
+      "words": 430,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Leave to remain applications",
+      "url": "/leave-to-remain-applications/",
+      "inHeader": true,
+      "words": 429,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Long residence applications",
+      "url": "/long-residence-applications/",
+      "inHeader": true,
+      "words": 404,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Deportation orders",
+      "url": "/deportation-orders/",
+      "inHeader": true,
+      "words": 415,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Stage 1 deportation",
+      "url": "/stage-1-deportation/",
+      "inHeader": true,
+      "words": 450,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Stage 2 deportation order",
+      "url": "/stage-2-deportation-order/",
+      "inHeader": true,
+      "words": 449,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Sponsor licence revocation",
+      "url": "/sponsor-licence-revocation/",
+      "inHeader": true,
+      "words": 404,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Immigration deception cases",
+      "url": "/immigration-deception-cases/",
+      "inHeader": true,
+      "words": 409,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Immigration detention complex cases",
+      "url": "/immigration-detention/",
+      "inHeader": true,
+      "words": 416,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Immigration bail cases",
+      "url": "/immigration-bail/",
+      "inHeader": true,
+      "words": 407,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "English test fraud cases",
+      "url": "/english-language-test-fraud/",
+      "inHeader": true,
+      "words": 418,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Business visas",
+      "url": "/uk-business-visas/",
+      "inHeader": true,
+      "words": 424,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "UK immigration applications",
+      "url": "/uk-immigration-applications/",
+      "inHeader": true,
+      "words": 413,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Challenging Home Office refusal decisions",
+      "url": "/uk-visa-refusal-solicitors/",
+      "inHeader": true,
+      "words": 420,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Student visas",
+      "url": "/uk-student-visas/",
+      "inHeader": true,
+      "words": 422,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "UK work visas",
+      "url": "/uk-work-visas/",
+      "inHeader": true,
+      "words": 406,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Judicial review cases in High Court",
+      "url": "/judicial-review-high-court/",
+      "inHeader": true,
+      "words": 418,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Judicial review in Upper Tribunal",
+      "url": "/judicial-review-upper-tribunal/",
+      "inHeader": true,
+      "words": 416,
+      "status": "Present"
+    },
+    {
+      "area": "Immigration",
+      "requestedService": "Appeals",
+      "url": "/immigration-appeals/",
+      "inHeader": true,
+      "words": 410,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Child arrangements orders",
+      "url": "/child-arrangements-orders/",
+      "inHeader": true,
+      "words": 416,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Non Molestation orders",
+      "url": "/non-molestation-orders/",
+      "inHeader": true,
+      "words": 416,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Occupation orders",
+      "url": "/occupation-orders/",
+      "inHeader": true,
+      "words": 418,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Children and Divorce",
+      "url": "/children-and-divorce/",
+      "inHeader": true,
+      "words": 398,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Family business and Divorce",
+      "url": "/family-businesses-and-divorce/",
+      "inHeader": true,
+      "words": 409,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Divorce lawyer / solicitor for Men",
+      "url": "/divorce-solicitors-for-men/",
+      "inHeader": true,
+      "words": 420,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Divorcing as a Stay-at-Home Mum",
+      "url": "/divorce-and-stay-at-home-mothers/",
+      "inHeader": true,
+      "words": 407,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Financial settlement",
+      "url": "/financial-settlement-divorce/",
+      "inHeader": true,
+      "words": 405,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "High net worth divorce Solicitors / Lawyers",
+      "url": "/high-net-worth-divorce/",
+      "inHeader": true,
+      "words": 399,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Responding to Divorce Petition",
+      "url": "/responding-to-a-divorce-application/",
+      "inHeader": true,
+      "words": 417,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "International Divorce",
+      "url": "/international-divorce/",
+      "inHeader": true,
+      "words": 393,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "No Fault Divorce",
+      "url": "/no-fault-divorce/",
+      "inHeader": true,
+      "words": 459,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Parents guide to child Arrangement orders",
+      "url": "/parents-guide-child-arrangements/",
+      "inHeader": true,
+      "words": 409,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Non-Molestation Order (duplicate)",
+      "url": "/non-molestation-orders/",
+      "inHeader": true,
+      "words": 416,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Post nup agreement",
+      "url": "/postnuptial-agreements/",
+      "inHeader": true,
+      "words": 398,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Prenup agreement",
+      "url": "/prenuptial-agreements/",
+      "inHeader": true,
+      "words": 392,
+      "status": "Present"
+    },
+    {
+      "area": "Family",
+      "requestedService": "Your Assets in Divorce",
+      "url": "/protecting-assets-in-divorce/",
+      "inHeader": true,
+      "words": 412,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Breach of contract",
+      "url": "/breach-of-contract-solicitors/",
+      "inHeader": true,
+      "words": 386,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Commercial Disputes",
+      "url": "/commercial-disputes/",
+      "inHeader": true,
+      "words": 367,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Debt recovery claims",
+      "url": "/debt-recovery-claims/",
+      "inHeader": true,
+      "words": 386,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Property disputes",
+      "url": "/property-disputes/",
+      "inHeader": true,
+      "words": 386,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Landlord and tenant disputes",
+      "url": "/landlord-and-tenant-disputes/",
+      "inHeader": true,
+      "words": 395,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Professional negligence claims",
+      "url": "/professional-negligence-claims/",
+      "inHeader": true,
+      "words": 396,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Neighbour disputes",
+      "url": "/neighbour-disputes/",
+      "inHeader": true,
+      "words": 371,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Boundary issues",
+      "url": "/boundary-disputes/",
+      "inHeader": true,
+      "words": 391,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Small Claims",
+      "url": "/small-claims/",
+      "inHeader": true,
+      "words": 381,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Construction and building works",
+      "url": "/construction-building-disputes/",
+      "inHeader": true,
+      "words": 382,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Dispute resolution",
+      "url": "/dispute-resolution/",
+      "inHeader": true,
+      "words": 382,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Injunctions",
+      "url": "/injunctions/",
+      "inHeader": true,
+      "words": 383,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Contract disputes",
+      "url": "/contract-disputes/",
+      "inHeader": true,
+      "words": 384,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Agency Dispute",
+      "url": "/agency-disputes/",
+      "inHeader": true,
+      "words": 376,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Non-payment disputes",
+      "url": "/non-payment-disputes/",
+      "inHeader": true,
+      "words": 393,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Breach of agreement",
+      "url": "/breach-of-agreement/",
+      "inHeader": true,
+      "words": 395,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Misrepresentation",
+      "url": "/misrepresentation-claims/",
+      "inHeader": true,
+      "words": 384,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Services contracts",
+      "url": "/services-contract-disputes/",
+      "inHeader": true,
+      "words": 381,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Unfair terms",
+      "url": "/unfair-contract-terms/",
+      "inHeader": true,
+      "words": 393,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Repudiatory breach",
+      "url": "/repudiatory-breach-of-contract/",
+      "inHeader": true,
+      "words": 392,
+      "status": "Present"
+    },
+    {
+      "area": "Civil Litigation",
+      "requestedService": "Unfair terms (duplicate)",
+      "url": "/unfair-contract-terms/",
+      "inHeader": true,
+      "words": 393,
+      "status": "Present"
+    },
+    {
+      "area": "Wills & Probate",
+      "requestedService": "Wills and Probate",
+      "url": "/wills-and-probate-solicitors/",
+      "inHeader": true,
+      "words": 411,
+      "status": "Present"
+    }
+  ]
+}

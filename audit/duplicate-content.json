@@ -1,0 +1,125 @@
+{
+  "method": "Shared five-word shingles divided by shorter document shingle count; local source comparison only. Not an external plagiarism certification.",
+  "pairs": [
+    {
+      "first": "fwblogs/Blog 2.odt",
+      "second": "fwblogs/Blog 5.odt",
+      "overlap": 0.887
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Beaconsfield.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Gerrards Cross.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Beaconsfield.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Maidenhead.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Beaconsfield.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Slough.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Beaconsfield.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Uxbridge.odt",
+      "overlap": 0.864
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Beaconsfield.odt",
+      "second": "fwforwebsite/Divorce Solicitor in West drayton.odt",
+      "overlap": 0.864
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Beaconsfield.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Windsor.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Gerrards Cross.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Maidenhead.odt",
+      "overlap": 0.864
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Gerrards Cross.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Slough.odt",
+      "overlap": 0.794
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Gerrards Cross.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Uxbridge.odt",
+      "overlap": 0.811
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Gerrards Cross.odt",
+      "second": "fwforwebsite/Divorce Solicitor in West drayton.odt",
+      "overlap": 0.791
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Gerrards Cross.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Windsor.odt",
+      "overlap": 0.864
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Maidenhead.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Slough.odt",
+      "overlap": 0.817
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Maidenhead.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Uxbridge.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Maidenhead.odt",
+      "second": "fwforwebsite/Divorce Solicitor in West drayton.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Maidenhead.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Windsor.odt",
+      "overlap": 0.864
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Slough.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Uxbridge.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Slough.odt",
+      "second": "fwforwebsite/Divorce Solicitor in West drayton.odt",
+      "overlap": 0.791
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Slough.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Windsor.odt",
+      "overlap": 0.817
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Uxbridge.odt",
+      "second": "fwforwebsite/Divorce Solicitor in West drayton.odt",
+      "overlap": 0.861
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in Uxbridge.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Windsor.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Divorce Solicitor in West drayton.odt",
+      "second": "fwforwebsite/Divorce Solicitor in Windsor.odt",
+      "overlap": 0.814
+    },
+    {
+      "first": "fwforwebsite/Immigration solicitor in London.odt",
+      "second": "fwforwebsite/Immigration solicitor in Windsor.odt",
+      "overlap": 0.788
+    },
+    {
+      "first": "fwarticles/Article 4.odt",
+      "second": "fwarticles/Article 6.odt",
+      "overlap": 0.465
+    }
+  ]
+}

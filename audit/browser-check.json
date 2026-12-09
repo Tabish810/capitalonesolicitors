@@ -1,0 +1,226 @@
+{
+  "checked": "2026-12-09",
+  "viewportChecks": 25,
+  "interactionChecks": [
+    "mobile navigation",
+    "service dropdown",
+    "Escape to close",
+    "FAQ expansion",
+    "required form fields",
+    "email draft generation",
+    "stale draft clearing",
+    "category filter",
+    "empty search",
+    "reset filters",
+    "genuine 404",
+    "no browser storage"
+  ],
+  "failures": [],
+  "checks": [
+    {
+      "width": 360,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 360,
+      "route": "/spouse-visa-solicitors/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 360,
+      "route": "/solicitors-in-east-london/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 360,
+      "route": "/contact-us/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 360,
+      "route": "/blog/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 390,
+      "route": "/spouse-visa-solicitors/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 390,
+      "route": "/solicitors-in-east-london/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 390,
+      "route": "/contact-us/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 390,
+      "route": "/blog/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 768,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 768,
+      "route": "/spouse-visa-solicitors/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 768,
+      "route": "/solicitors-in-east-london/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 768,
+      "route": "/contact-us/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 768,
+      "route": "/blog/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1024,
+      "route": "/spouse-visa-solicitors/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1024,
+      "route": "/solicitors-in-east-london/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1024,
+      "route": "/contact-us/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1024,
+      "route": "/blog/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1440,
+      "route": "/spouse-visa-solicitors/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1440,
+      "route": "/solicitors-in-east-london/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1440,
+      "route": "/contact-us/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    },
+    {
+      "width": 1440,
+      "route": "/blog/",
+      "overflow": false,
+      "h1": 1,
+      "loaded": true,
+      "fonts": true
+    }
+  ],
+  "storage": {
+    "cookies": "",
+    "local": 0,
+    "session": 0
+  }
+}

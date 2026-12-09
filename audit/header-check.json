@@ -1,0 +1,101 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "label": "Immigration",
+      "items": 26,
+      "overflow": false,
+      "left": 28,
+      "right": 370
+    },
+    {
+      "width": 390,
+      "label": "Family",
+      "items": 16,
+      "overflow": false,
+      "left": 28,
+      "right": 370
+    },
+    {
+      "width": 390,
+      "label": "Civil Litigation",
+      "items": 20,
+      "overflow": false,
+      "left": 28,
+      "right": 370
+    },
+    {
+      "width": 768,
+      "label": "Immigration",
+      "items": 26,
+      "overflow": false,
+      "left": 44,
+      "right": 732
+    },
+    {
+      "width": 768,
+      "label": "Family",
+      "items": 16,
+      "overflow": false,
+      "left": 44,
+      "right": 732
+    },
+    {
+      "width": 768,
+      "label": "Civil Litigation",
+      "items": 20,
+      "overflow": false,
+      "left": 44,
+      "right": 732
+    },
+    {
+      "width": 1100,
+      "label": "Immigration",
+      "items": 26,
+      "overflow": false,
+      "left": 36,
+      "right": 1064
+    },
+    {
+      "width": 1100,
+      "label": "Family",
+      "items": 16,
+      "overflow": false,
+      "left": 36,
+      "right": 1064
+    },
+    {
+      "width": 1100,
+      "label": "Civil Litigation",
+      "items": 20,
+      "overflow": false,
+      "left": 36,
+      "right": 1064
+    },
+    {
+      "width": 1440,
+      "label": "Immigration",
+      "items": 26,
+      "overflow": false,
+      "left": 170,
+      "right": 1270
+    },
+    {
+      "width": 1440,
+      "label": "Family",
+      "items": 16,
+      "overflow": false,
+      "left": 170,
+      "right": 1270
+    },
+    {
+      "width": 1440,
+      "label": "Civil Litigation",
+      "items": 20,
+      "overflow": false,
+      "left": 170,
+      "right": 1270
+    }
+  ],
+  "failures": []
+}

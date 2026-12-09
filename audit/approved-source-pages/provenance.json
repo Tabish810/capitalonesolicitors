@@ -1,0 +1,25 @@
+{
+  "privacy-policy": {
+    "title": "Privacy Policy",
+    "sourceUrl": "https://capitalonesolicitors.co.uk/privacy-policy/",
+    "approvedBy": "Client instruction in this conversation",
+    "approvedOn": "2026-12-09",
+    "adjustments": [
+      "Fax label and number omitted in accordance with the prior no-fax instruction.",
+      "Existing subsection label promoted to a semantic heading; inline styling removed; telephone URI punctuation corrected."
+    ],
+    "blocks": 31
+  },
+  "about-us": {
+    "title": "About Us",
+    "sourceUrl": "https://capitalonesolicitors.co.uk/about-us/",
+    "approvedBy": "Client instruction in this conversation",
+    "approvedOn": "2026-12-09",
+    "adjustments": [
+      "Repeated About Us label omitted because the page already has that H1.",
+      "Hayes described as a virtual office, consistent with the source website contact navigation; Slough remains the physical office.",
+      "Old success-stories CTA omitted: no approved local success statistics or stories have been supplied."
+    ],
+    "blocks": 7
+  }
+}

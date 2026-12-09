@@ -1,0 +1,255 @@
+{
+  "viewportSlideChecks": 25,
+  "autoplayMilliseconds": 2500,
+  "checkedBehaviours": [
+    "automatic advance",
+    "pause",
+    "resume",
+    "manual issue selection",
+    "reduced motion",
+    "stable CTA position",
+    "single H1",
+    "no horizontal overflow",
+    "heading dividers",
+    "East and Central London priority"
+  ],
+  "pageChecks": {
+    "headingRules": true,
+    "locationOrder": [
+      "East London",
+      "Central London",
+      "West London",
+      "Slough"
+    ],
+    "topbar": " Supporting clients in East London, Central London & across London.",
+    "h1Count": 1
+  },
+  "failures": [],
+  "checks": [
+    {
+      "width": 360,
+      "title": "Immigration & Expired Visas",
+      "overflow": false,
+      "textBottom": 294.4888916015625,
+      "headingBottom": 294.46875,
+      "actionY": 473.859375,
+      "heading": "Immigration & Expired Visas"
+    },
+    {
+      "width": 360,
+      "title": "Domestic Abuse & Legal Protection",
+      "overflow": false,
+      "textBottom": 299.46875,
+      "headingBottom": 294.46875,
+      "actionY": 473.859375,
+      "heading": "Domestic Abuse & Legal Protection"
+    },
+    {
+      "width": 360,
+      "title": "Divorce & Separation",
+      "overflow": false,
+      "textBottom": 299.46875,
+      "headingBottom": 294.46875,
+      "actionY": 473.859375,
+      "heading": "Divorce & Separation"
+    },
+    {
+      "width": 360,
+      "title": "Spouse & Partner Visas",
+      "overflow": false,
+      "textBottom": 299.46875,
+      "headingBottom": 294.46875,
+      "actionY": 473.859375,
+      "heading": "Spouse & Partner Visas"
+    },
+    {
+      "width": 360,
+      "title": "Child Arrangements & Custody",
+      "overflow": false,
+      "textBottom": 299.46875,
+      "headingBottom": 294.46875,
+      "actionY": 473.859375,
+      "heading": "Child Arrangements & Custody"
+    },
+    {
+      "width": 390,
+      "title": "Immigration & Expired Visas",
+      "overflow": false,
+      "textBottom": 280.51153564453125,
+      "headingBottom": 278.46875,
+      "actionY": 457.859375,
+      "heading": "Immigration & Expired Visas"
+    },
+    {
+      "width": 390,
+      "title": "Domestic Abuse & Legal Protection",
+      "overflow": false,
+      "textBottom": 283.46875,
+      "headingBottom": 278.46875,
+      "actionY": 457.859375,
+      "heading": "Domestic Abuse & Legal Protection"
+    },
+    {
+      "width": 390,
+      "title": "Divorce & Separation",
+      "overflow": false,
+      "textBottom": 283.46875,
+      "headingBottom": 278.46875,
+      "actionY": 457.859375,
+      "heading": "Divorce & Separation"
+    },
+    {
+      "width": 390,
+      "title": "Spouse & Partner Visas",
+      "overflow": false,
+      "textBottom": 283.46875,
+      "headingBottom": 278.46875,
+      "actionY": 457.859375,
+      "heading": "Spouse & Partner Visas"
+    },
+    {
+      "width": 390,
+      "title": "Child Arrangements & Custody",
+      "overflow": false,
+      "textBottom": 283.46875,
+      "headingBottom": 278.46875,
+      "actionY": 457.859375,
+      "heading": "Child Arrangements & Custody"
+    },
+    {
+      "width": 768,
+      "title": "Immigration & Expired Visas",
+      "overflow": false,
+      "textBottom": 380.70782470703125,
+      "headingBottom": 377.921875,
+      "actionY": 564.90625,
+      "heading": "Immigration & Expired Visas"
+    },
+    {
+      "width": 768,
+      "title": "Domestic Abuse & Legal Protection",
+      "overflow": false,
+      "textBottom": 382.921875,
+      "headingBottom": 377.921875,
+      "actionY": 564.90625,
+      "heading": "Domestic Abuse & Legal Protection"
+    },
+    {
+      "width": 768,
+      "title": "Divorce & Separation",
+      "overflow": false,
+      "textBottom": 382.921875,
+      "headingBottom": 377.921875,
+      "actionY": 564.90625,
+      "heading": "Divorce & Separation"
+    },
+    {
+      "width": 768,
+      "title": "Spouse & Partner Visas",
+      "overflow": false,
+      "textBottom": 382.921875,
+      "headingBottom": 377.921875,
+      "actionY": 564.90625,
+      "heading": "Spouse & Partner Visas"
+    },
+    {
+      "width": 768,
+      "title": "Child Arrangements & Custody",
+      "overflow": false,
+      "textBottom": 382.921875,
+      "headingBottom": 377.921875,
+      "actionY": 564.90625,
+      "heading": "Child Arrangements & Custody"
+    },
+    {
+      "width": 1024,
+      "title": "Immigration & Expired Visas",
+      "overflow": false,
+      "textBottom": 319.23345947265625,
+      "headingBottom": 317.53125,
+      "actionY": 478.125,
+      "heading": "Immigration & Expired Visas"
+    },
+    {
+      "width": 1024,
+      "title": "Domestic Abuse & Legal Protection",
+      "overflow": false,
+      "textBottom": 322.53125,
+      "headingBottom": 317.53125,
+      "actionY": 478.125,
+      "heading": "Domestic Abuse & Legal Protection"
+    },
+    {
+      "width": 1024,
+      "title": "Divorce & Separation",
+      "overflow": false,
+      "textBottom": 322.53125,
+      "headingBottom": 317.53125,
+      "actionY": 478.125,
+      "heading": "Divorce & Separation"
+    },
+    {
+      "width": 1024,
+      "title": "Spouse & Partner Visas",
+      "overflow": false,
+      "textBottom": 322.53125,
+      "headingBottom": 317.53125,
+      "actionY": 478.125,
+      "heading": "Spouse & Partner Visas"
+    },
+    {
+      "width": 1024,
+      "title": "Child Arrangements & Custody",
+      "overflow": false,
+      "textBottom": 322.53125,
+      "headingBottom": 317.53125,
+      "actionY": 478.125,
+      "heading": "Child Arrangements & Custody"
+    },
+    {
+      "width": 1440,
+      "title": "Immigration & Expired Visas",
+      "overflow": false,
+      "textBottom": 376.4219970703125,
+      "headingBottom": 374.71875,
+      "actionY": 535.3125,
+      "heading": "Immigration & Expired Visas"
+    },
+    {
+      "width": 1440,
+      "title": "Domestic Abuse & Legal Protection",
+      "overflow": false,
+      "textBottom": 379.71875,
+      "headingBottom": 374.71875,
+      "actionY": 535.3125,
+      "heading": "Domestic Abuse & Legal Protection"
+    },
+    {
+      "width": 1440,
+      "title": "Divorce & Separation",
+      "overflow": false,
+      "textBottom": 379.71875,
+      "headingBottom": 374.71875,
+      "actionY": 535.3125,
+      "heading": "Divorce & Separation"
+    },
+    {
+      "width": 1440,
+      "title": "Spouse & Partner Visas",
+      "overflow": false,
+      "textBottom": 379.71875,
+      "headingBottom": 374.71875,
+      "actionY": 535.3125,
+      "heading": "Spouse & Partner Visas"
+    },
+    {
+      "width": 1440,
+      "title": "Child Arrangements & Custody",
+      "overflow": false,
+      "textBottom": 379.71875,
+      "headingBottom": 374.71875,
+      "actionY": 535.3125,
+      "heading": "Child Arrangements & Custody"
+    }
+  ]
+}

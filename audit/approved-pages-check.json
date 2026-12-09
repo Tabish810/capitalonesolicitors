@@ -1,0 +1,68 @@
+{
+  "checked": "2026-12-09",
+  "sourceChecks": [
+    {
+      "slug": "privacy-policy",
+      "fullSourceCopyMatches": true,
+      "listItems": 29,
+      "headings": 11
+    },
+    {
+      "slug": "about-us",
+      "fullSourceCopyMatches": true,
+      "listItems": 13,
+      "headings": 1
+    }
+  ],
+  "viewportChecks": [
+    {
+      "slug": "privacy-policy",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "copyVisible": true
+    },
+    {
+      "slug": "about-us",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "copyVisible": true
+    },
+    {
+      "slug": "privacy-policy",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "copyVisible": true
+    },
+    {
+      "slug": "about-us",
+      "width": 768,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "copyVisible": true
+    },
+    {
+      "slug": "privacy-policy",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "copyVisible": true
+    },
+    {
+      "slug": "about-us",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1,
+      "copyVisible": true
+    }
+  ],
+  "failures": []
+}

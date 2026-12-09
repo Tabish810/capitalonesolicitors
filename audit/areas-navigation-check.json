@@ -1,0 +1,40 @@
+{
+  "checks": [
+    {
+      "width": 390,
+      "locations": 14,
+      "overflow": false,
+      "logoRight": 210,
+      "navLeft": 0
+    },
+    {
+      "width": 768,
+      "locations": 14,
+      "overflow": false,
+      "logoRight": 221,
+      "navLeft": 0
+    },
+    {
+      "width": 1060,
+      "locations": 14,
+      "overflow": false,
+      "logoRight": 221,
+      "navLeft": 382.765625
+    },
+    {
+      "width": 1100,
+      "locations": 14,
+      "overflow": false,
+      "logoRight": 221,
+      "navLeft": 422.765625
+    },
+    {
+      "width": 1440,
+      "locations": 14,
+      "overflow": false,
+      "logoRight": 308,
+      "navLeft": 583.28125
+    }
+  ],
+  "failures": []
+}

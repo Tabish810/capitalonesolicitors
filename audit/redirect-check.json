@@ -1,0 +1,7 @@
+{
+  "checked": "2026-12-09",
+  "tested": 209,
+  "httpPages": 122,
+  "failures": [],
+  "note": "Local preview server and exported targets only. The selected production host must apply the supplied exact-match rules and be re-tested before launch."
+}

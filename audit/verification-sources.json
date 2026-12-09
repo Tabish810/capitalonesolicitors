@@ -1,0 +1,94 @@
+{
+  "checked": "2026-12-09",
+  "sources": [
+    {
+      "url": "https://find-and-update.company-information.service.gov.uk/company/11081823",
+      "purpose": "Registered entity, company number and registered office",
+      "result": "CAPITAL ONE SERVICES SOLICITORS LTD, active company, Slough registered office confirmed."
+    },
+    {
+      "url": "https://www.sra.org.uk/consumers/register/organisation/?sraNumber=662798",
+      "purpose": "Trading name, regulation, address, landline and listed solicitors",
+      "result": "Capital One Solicitors trading name, SRA 662798, Slough office and 01753382782 confirmed. Current listed people used without invented biographies."
+    },
+    {
+      "url": "https://capitalonesolicitors.co.uk/",
+      "purpose": "Business content, service architecture, existing review claim and URL crawl",
+      "result": "Archived current pages and sitemaps. Homepage displays 87 reviews; no current Google aggregate rating independently established. Existing fees/complaints and older contact details require client reconfirmation."
+    },
+    {
+      "url": "https://justinlaw.co.uk/",
+      "purpose": "UX reference only",
+      "result": "Studied concise practice-area navigation and contact presentation. Original typography, layout, palette and composition created for this project."
+    },
+    {
+      "url": "https://www.sra.org.uk/solicitors/standards-regulations/transparency-rules/",
+      "purpose": "Current pricing, complaints and digital badge requirements",
+      "result": "Applicable-scope checklist supplied. Client fee, complaints and badge information still required; no claim of completed regulatory compliance."
+    },
+    {
+      "url": "https://www.legalombudsman.org.uk/for-consumers/complaints-process/bringing-a-complaint-to-us/",
+      "purpose": "Independent complaints route",
+      "result": "Official process and current checker linked. Numeric time limits and old contact address not reproduced."
+    },
+    {
+      "url": "https://www.gov.uk/uk-family-visa",
+      "purpose": "Family visa reference",
+      "result": "General route reference only. No numeric financial requirements, application fees or processing times reproduced."
+    },
+    {
+      "url": "https://www.gov.uk/uk-family-visa/private-life",
+      "purpose": "Private-life applications",
+      "result": "Route distinctions checked; individual eligibility still requires solicitor review. No numerical residence threshold published."
+    },
+    {
+      "url": "https://www.gov.uk/uk-visa-sponsorship-employers",
+      "purpose": "Employer sponsorship reference",
+      "result": "Employer licence distinguished from worker visa; no promise of approval or historic renewal claim."
+    },
+    {
+      "url": "https://www.gov.uk/guidance/immigration-rules",
+      "purpose": "Current official immigration guidance",
+      "result": "Linked as the current rule source. Draft avoids asserting unverified named policy changes."
+    },
+    {
+      "url": "https://www.gov.uk/divorce",
+      "purpose": "Divorce terminology and official guidance",
+      "result": "Historic petition terminology and old response deadlines not relied on. Draft uses application, conditional order and final order."
+    },
+    {
+      "url": "https://www.gov.uk/looking-after-children-divorce",
+      "purpose": "Children and separation reference",
+      "result": "General information considered; individual service pages remain pending qualified review."
+    },
+    {
+      "url": "https://www.gov.uk/make-court-claim-for-money",
+      "purpose": "Civil claim guidance",
+      "result": "General official resource linked; no court fee or track-value threshold asserted."
+    },
+    {
+      "url": "https://www.gov.uk/applying-for-probate",
+      "purpose": "Probate reference",
+      "result": "Official guidance linked without inventing the firm's actual specialist service scope."
+    },
+    {
+      "url": "https://nextjs.org/docs/app/guides/static-exports",
+      "purpose": "Static Next.js architecture",
+      "result": "output: export, generateStaticParams and static metadata routes used. No server-only feature or runtime image optimiser."
+    },
+    {
+      "url": "https://www.gov.uk/government/publications/deporting-non-eea-foreign-nationals/deportation-on-conducive-grounds-immigration-act-1971-and-uk-borders-act-2007-accessible",
+      "purpose": "Stage 1 and stage 2 deportation page distinctions",
+      "result": "Current Home Office guidance checked. No numeric response deadline or guaranteed remedy asserted."
+    }
+  ],
+  "plagiarismSpotChecks": {
+    "scope": "Targeted search-engine checks and local five-word shingle comparison. Not a comprehensive paid plagiarism scan or certification.",
+    "finding": "Source wording about forensic financial analysis and in-house accounting overlaps Justin Law materials. Those unsupported staffing and performance claims were removed and the relevant copy was rewritten.",
+    "referenceUrls": [
+      "https://justinlaw.co.uk/divorce-for-stay-at-home-mums/",
+      "https://justinlaw.co.uk/divorce-for-men/",
+      "https://capitalonesolicitors.co.uk/divorcing-as-a-stay-at-home-mum/"
+    ]
+  }
+}

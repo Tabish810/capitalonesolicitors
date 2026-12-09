@@ -1,0 +1,40 @@
+{
+  "crawled": 467,
+  "discovered": 467,
+  "unvisited": [],
+  "sitemapEndpoints": [
+    {
+      "url": "https://capitalonesolicitors.co.uk/robots.txt",
+      "status": 200
+    },
+    {
+      "url": "https://capitalonesolicitors.co.uk/sitemap_index.xml",
+      "status": 200
+    },
+    {
+      "url": "https://capitalonesolicitors.co.uk/post-sitemap1.xml",
+      "status": 200
+    },
+    {
+      "url": "https://capitalonesolicitors.co.uk/post-sitemap2.xml",
+      "status": 200
+    },
+    {
+      "url": "https://capitalonesolicitors.co.uk/page-sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://capitalonesolicitors.co.uk/local-sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://capitalonesolicitors.co.uk/wp-sitemap.xml",
+      "status": 200
+    },
+    {
+      "url": "https://capitalonesolicitors.co.uk/sitemap.xml",
+      "status": 200
+    }
+  ],
+  "checked": "2026-12-09"
+}
