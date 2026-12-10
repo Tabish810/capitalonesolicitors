@@ -1,0 +1,53 @@
+{
+  "checked": "2026-12-10",
+  "reviewCount": 8,
+  "approvedTotalReviews": 87,
+  "sourceNamesAndTextPreserved": true,
+  "ownerApproved": true,
+  "viewportChecks": [
+    {
+      "width": 360,
+      "overflow": false,
+      "reviews": 8,
+      "beforeExpertise": true,
+      "summary": true
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "reviews": 8,
+      "beforeExpertise": true,
+      "summary": true
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "reviews": 8,
+      "beforeExpertise": true,
+      "summary": true
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "reviews": 8,
+      "beforeExpertise": true,
+      "summary": true
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "reviews": 8,
+      "beforeExpertise": true,
+      "summary": true
+    }
+  ],
+  "interactionChecks": [
+    "next review",
+    "previous review",
+    "full review expansion",
+    "review collapse",
+    "final review reachable",
+    "reduced motion"
+  ],
+  "failures": []
+}

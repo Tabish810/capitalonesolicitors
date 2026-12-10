@@ -1,0 +1,65 @@
+{
+  "checked": "2026-12-10",
+  "exportedPages": 125,
+  "checks": [
+    {
+      "width": 360,
+      "overflow": false,
+      "badgeWidth": 275,
+      "badgeHeight": 163,
+      "logoLoaded": true,
+      "logoWidth": 230,
+      "frameUrl": "https://cdn.yoshki.com/iframe/55845r.html"
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "badgeWidth": 275,
+      "badgeHeight": 163,
+      "logoLoaded": true,
+      "logoWidth": 230,
+      "frameUrl": "https://cdn.yoshki.com/iframe/55845r.html"
+    },
+    {
+      "width": 768,
+      "overflow": false,
+      "badgeWidth": 275,
+      "badgeHeight": 163,
+      "logoLoaded": true,
+      "logoWidth": 230,
+      "frameUrl": "https://cdn.yoshki.com/iframe/55845r.html"
+    },
+    {
+      "width": 1024,
+      "overflow": false,
+      "badgeWidth": 275,
+      "badgeHeight": 163,
+      "logoLoaded": true,
+      "logoWidth": 230,
+      "frameUrl": "https://cdn.yoshki.com/iframe/55845r.html"
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "badgeWidth": 275,
+      "badgeHeight": 163,
+      "logoLoaded": true,
+      "logoWidth": 230,
+      "frameUrl": "https://cdn.yoshki.com/iframe/55845r.html"
+    }
+  ],
+  "provider": {
+    "url": "https://cdn.yoshki.com/iframe/55845r.html",
+    "loaded": true,
+    "verificationLinks": [
+      "https://yoshki.com/validate.aspx?083082065+069110103108105115104067111108111117114+068101102097117108116046112110103+104116116112058047047108111099097108104111115116058051049048048047"
+    ]
+  },
+  "note": "Exact provider iframe retained. Verification is domain-bound; localhost is not the registered production domain. No date, badge image or successful local verification has been fabricated.",
+  "sources": [
+    "https://capitalonesolicitors.co.uk/",
+    "https://www.yoshki.com/sra/",
+    "https://www.sra.org.uk/solicitors/resources/fees/clickable-logo/"
+  ],
+  "failures": []
+}

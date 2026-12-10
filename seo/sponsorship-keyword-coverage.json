@@ -1,0 +1,115 @@
+{
+  "checked": "2026-12-10",
+  "method": "Rendered main content only. Navigation, footer, sidebars, scripts, metadata and blog contents links excluded. Natural wording is reported separately from exact requested phrases.",
+  "keywords": 7,
+  "covered": 7,
+  "primaryBlogKeywordIntents": 7,
+  "blogsReviewed": 7,
+  "blogsUpdated": 4,
+  "rows": [
+    {
+      "keyword": "UK sponsorship licence solicitors",
+      "targetUrl": "/sponsor-licence-applications/",
+      "matchedWording": "UK sponsorship licence solicitors",
+      "exactRequestedPhraseOnTarget": true,
+      "primaryBlogCovered": true,
+      "renderedPages": [
+        "/",
+        "/blog/",
+        "/immigration-solicitors/",
+        "/sponsor-licence-applications/",
+        "/sponsorship-licence-solicitors-southall/",
+        "/blog/preparing-a-uk-sponsor-licence-application/"
+      ]
+    },
+    {
+      "keyword": "Sponsor licence UK application",
+      "targetUrl": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "matchedWording": "UK sponsor licence application",
+      "exactRequestedPhraseOnTarget": false,
+      "primaryBlogCovered": true,
+      "renderedPages": [
+        "/",
+        "/blog/",
+        "/immigration-solicitors/",
+        "/services/",
+        "/sponsor-licence-applications/",
+        "/sponsorship-licence-solicitors-birmingham/",
+        "/sponsorship-licence-solicitors-london/",
+        "/sponsorship-licence-solicitors-manchester/",
+        "/sponsorship-licence-solicitors-slough/",
+        "/sponsorship-licence-solicitors-southall/",
+        "/blog/preparing-a-uk-sponsor-licence-application/",
+        "/blog/responding-to-immigration-policy-changes/"
+      ]
+    },
+    {
+      "keyword": "Skilled Worker visa sponsorship UK",
+      "targetUrl": "/uk-work-visas/",
+      "matchedWording": "Skilled Worker visa sponsorship in the UK",
+      "exactRequestedPhraseOnTarget": false,
+      "primaryBlogCovered": true,
+      "renderedPages": [
+        "/immigration-solicitors/",
+        "/sponsor-licence-applications/",
+        "/sponsorship-licence-solicitors-manchester/",
+        "/uk-work-visas/",
+        "/blog/family-visa-documents/",
+        "/blog/preparing-a-uk-sponsor-licence-application/",
+        "/blog/responding-to-immigration-policy-changes/",
+        "/blog/spouse-visa-application-requirements/"
+      ]
+    },
+    {
+      "keyword": "Immigration solicitors sponsorship licence",
+      "targetUrl": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "matchedWording": "Immigration solicitors for sponsorship licence advice",
+      "exactRequestedPhraseOnTarget": false,
+      "primaryBlogCovered": true,
+      "renderedPages": [
+        "/immigration-solicitors/",
+        "/sponsorship-licence-solicitors-london/",
+        "/blog/preparing-a-uk-sponsor-licence-application/"
+      ]
+    },
+    {
+      "keyword": "Sponsor licence compliance UK",
+      "targetUrl": "/sponsor-licence-revocation/",
+      "matchedWording": "Sponsor licence compliance in the UK",
+      "exactRequestedPhraseOnTarget": false,
+      "primaryBlogCovered": true,
+      "renderedPages": [
+        "/immigration-solicitors/",
+        "/sponsor-licence-applications/",
+        "/sponsor-licence-revocation/",
+        "/sponsorship-licence-solicitors-birmingham/",
+        "/blog/preparing-a-uk-sponsor-licence-application/",
+        "/blog/responding-to-immigration-policy-changes/"
+      ]
+    },
+    {
+      "keyword": "Apply for sponsor licence UK",
+      "targetUrl": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "matchedWording": "apply for a sponsor licence in the UK",
+      "exactRequestedPhraseOnTarget": false,
+      "primaryBlogCovered": true,
+      "renderedPages": [
+        "/sponsor-licence-applications/",
+        "/sponsorship-licence-solicitors-slough/",
+        "/blog/preparing-a-uk-sponsor-licence-application/"
+      ]
+    },
+    {
+      "keyword": "Sponsor licence lawyers London",
+      "targetUrl": "/sponsorship-licence-solicitors-london/",
+      "matchedWording": "sponsor licence lawyers in London",
+      "exactRequestedPhraseOnTarget": false,
+      "primaryBlogCovered": true,
+      "renderedPages": [
+        "/sponsorship-licence-solicitors-london/",
+        "/blog/preparing-a-uk-sponsor-licence-application/"
+      ]
+    }
+  ],
+  "failures": []
+}

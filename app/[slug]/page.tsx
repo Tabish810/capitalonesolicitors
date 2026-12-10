@@ -1,6 +1,6 @@
 import type {Metadata} from 'next';
 import {notFound} from 'next/navigation';
-import {site,practices,commonFaqs} from '@/content/site';
+import {site,practices,commonFaqs,socialOpenGraph} from '@/content/site';
 import {services,type Service} from '@/content/services';
 import {locations,type Location} from '@/content/locations';
 import {legalPages,type LegalPage} from '@/content/legal';
@@ -13,7 +13,7 @@ const standard=[{slug:'about-us',title:'About Us',intro:'Learn about Capital One
 export const dynamicParams=false;
 export function generateStaticParams(){return [...standard,...practices,...services,...locations,...legalPages].map(x=>({slug:x.slug}));}
 function resolve(slug:string){return [...standard,...practices,...services,...locations,...legalPages].find(x=>x.slug===slug)}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const page=resolve(slug);if(!page)return {};const title=page.title;const description='intro' in page?page.intro:'description' in page?page.description:'';return {title,description:description.slice(0,158),alternates:{canonical:`/${slug}/`},openGraph:{title,description:description.slice(0,158),url:`/${slug}/`}}}
+export async function generateMetadata({params}:{params:Promise<{slug:string}>}):Promise<Metadata>{const {slug}=await params;const page=resolve(slug);if(!page)return {};const title=page.title;const description='intro' in page?page.intro:'description' in page?page.description:'';return {title,description:description.slice(0,158),alternates:{canonical:`/${slug}/`},openGraph:{...socialOpenGraph,title,description:description.slice(0,158),url:`/${slug}/`}}}
 export default async function ContentPage({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const page=resolve(slug);if(!page)notFound();const service=services.find(s=>s.slug===slug);const practice=practices.find(s=>s.slug===slug);const location=locations.find(s=>s.slug===slug);const legal=legalPages.find(s=>s.slug===slug);const intro='intro' in page?page.intro:'description' in page?page.description:'';
  return <main id="main-content"><div className="container"><Breadcrumbs items={[...(service?[{name:service.area,url:`/${practices.find(p=>p.title===service.area)?.slug||'services'}/`}]:[]),{name:page.title,url:`/${slug}/`}]}/></div><section className={`page-hero ${slug==='contact-us'?'contact-hero':''}`}><div className="container"><Eyebrow>{service?.area||practice?.title||(location?'Areas we serve':legal?'Client information':slug==='about-us'?'The firm':'Capital One Solicitors')}</Eyebrow><h1>{page.title}</h1><p>{intro}</p>{!legal&&slug!=='contact-us'&&<a className="button" href="/contact-us/">Book a consultation</a>}</div></section>
  {service?<ServiceContent service={service}/>:practice?<PracticeContent practice={practice}/>:location?<LocationContent location={location}/>:legal?<LegalContent page={legal}/>:slug==='contact-us'?<ContactContent/>:slug==='about-us'?<AboutContent/>:slug==='services'?<ServicesContent/>:<AreasContent/>}</main>

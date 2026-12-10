@@ -15,7 +15,10 @@
     "audit:services": "node scripts/check-requested-services.mjs",
     "audit:homepage": "node scripts/check-homepage.mjs",
     "audit:keywords": "node scripts/check-rendered-keywords.mjs",
-    "audit:approved-pages": "node scripts/check-approved-pages.mjs"
+    "audit:approved-pages": "node scripts/check-approved-pages.mjs",
+    "audit:lighthouse:home": "node scripts/lighthouse.mjs --homepage",
+    "audit:footer": "node scripts/check-footer.mjs",
+    "audit:blogs": "node scripts/check-layout-blog-seo.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

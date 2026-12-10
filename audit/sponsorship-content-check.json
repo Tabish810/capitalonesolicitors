@@ -1,0 +1,121 @@
+{
+  "checked": "2026-12-10",
+  "viewportChecks": 16,
+  "checks": [
+    {
+      "route": "/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/responding-to-immigration-policy-changes/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/family-visa-documents/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/spouse-visa-application-requirements/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/private-and-family-life-applications/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/private-life-long-residence-evidence/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/preparing-for-family-law-advice/",
+      "width": 390,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/responding-to-immigration-policy-changes/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/family-visa-documents/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/spouse-visa-application-requirements/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/private-and-family-life-applications/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/private-life-long-residence-evidence/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    },
+    {
+      "route": "/blog/preparing-for-family-law-advice/",
+      "width": 1440,
+      "status": 200,
+      "overflow": false,
+      "h1": 1
+    }
+  ],
+  "matchingBlogs": 1,
+  "homepageSponsorLinkWorks": true,
+  "failures": []
+}

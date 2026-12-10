@@ -1,0 +1,103 @@
+{
+  "checked": "2026-12-10",
+  "checks": [
+    {
+      "width": 320,
+      "overflow": false,
+      "links": [
+        {
+          "label": "Facebook (opens in a new tab)",
+          "href": "https://facebook.com/share/1A8YJtrLs4",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "icon": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "label": "Instagram (opens in a new tab)",
+          "href": "https://instagram.com",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "icon": true,
+          "width": 44,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "overflow": false,
+      "links": [
+        {
+          "label": "Facebook (opens in a new tab)",
+          "href": "https://facebook.com/share/1A8YJtrLs4",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "icon": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "label": "Instagram (opens in a new tab)",
+          "href": "https://instagram.com",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "icon": true,
+          "width": 44,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 760,
+      "overflow": false,
+      "links": [
+        {
+          "label": "Facebook (opens in a new tab)",
+          "href": "https://facebook.com/share/1A8YJtrLs4",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "icon": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "label": "Instagram (opens in a new tab)",
+          "href": "https://instagram.com",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "icon": true,
+          "width": 44,
+          "height": 44
+        }
+      ]
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "links": [
+        {
+          "label": "Facebook (opens in a new tab)",
+          "href": "https://facebook.com/share/1A8YJtrLs4",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "icon": true,
+          "width": 44,
+          "height": 44
+        },
+        {
+          "label": "Instagram (opens in a new tab)",
+          "href": "https://instagram.com",
+          "target": "_blank",
+          "rel": "noopener noreferrer",
+          "icon": true,
+          "width": 44,
+          "height": 44
+        }
+      ]
+    }
+  ],
+  "failures": [],
+  "instagram": "Client-supplied general URL pending firm profile link."
+}

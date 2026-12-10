@@ -19,8 +19,12 @@
     },
     {
       "id": "reviews",
-      "approved": false,
-      "required": "Current original review source, rating, count, check date and permission for any selected testimonial. The existing site displays 87 reviews; this alone does not verify a current rating. No stars, numeric count or testimonials are displayed in the new build."
+      "approved": true,
+      "required": "Owner-confirmed client approval received for the existing Excellent / Based on 87 reviews section and its eight displayed Google reviews. Original author names and review wording retained.",
+      "sourceUrl": "https://capitalonesolicitors.co.uk/",
+      "approvedOn": "2026-12-10",
+      "displayedReviews": 8,
+      "approvedReviewCount": 87
     },
     {
       "id": "legal-review",
@@ -40,7 +44,15 @@
     {
       "id": "sra-badge",
       "approved": false,
-      "required": "Provide and validate the authorised SRA digital badge integration, then review its impact on privacy, cookies and performance. A register link is present but does not replace the badge."
+      "required": "Client-requested official Yoshki iframe is implemented using the existing website embed. Complete final verification on the registered production domain and review provider privacy/cookie behaviour before launch; localhost cannot establish production-domain verification.",
+      "implementation": {
+        "iframeUrl": "https://cdn.yoshki.com/iframe/55845r.html",
+        "sourceUrl": "https://capitalonesolicitors.co.uk/",
+        "installedOn": "2026-12-10",
+        "width": 275,
+        "height": 163,
+        "clientRequested": true
+      }
     },
     {
       "id": "privacy",
@@ -100,5 +112,10 @@
     "responseProcess": null,
     "escalation": null
   },
-  "publishingInstruction": "Do not remove noindex, publish or replace the existing website until the required content, migration and regulatory approvals have been completed. Statistics/reviews may be omitted only with explicit client approval."
+  "publishingInstruction": "The client explicitly requested all content pages be indexable on 10 December 2026. Indexable metadata and sitemap inclusion are enabled independently of launch approval. Do not publish or replace the existing website until required content, migration and regulatory approvals are complete. Statistics/reviews may be omitted only with explicit client approval.",
+  "indexingInstruction": {
+    "indexable": true,
+    "requestedOn": "2026-12-10",
+    "scope": "All 122 content pages; error pages remain excluded from the sitemap and noindex."
+  }
 }

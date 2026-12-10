@@ -1,0 +1,62 @@
+{
+  "checked": "2026-12-10",
+  "results": [
+    {
+      "name": "live",
+      "url": "https://capitalonesolicitors.co.uk/",
+      "frame": "https://cdn.yoshki.com/iframe/55845r.html",
+      "referrer": "https://capitalonesolicitors.co.uk/",
+      "images": [
+        {
+          "src": "https://cdn.yoshki.com/SRA/EnglishColour/275/0/_Default.png",
+          "width": 275,
+          "background": "none"
+        },
+        {
+          "src": "https://cdn.yoshki.com/SRA/EnglishColour/275/0/-Default.png?a=121*01$010601210=4012501060=7012@=90=@124012@=70=401$0=40125012@1230124@5501$012@05501260=6",
+          "width": 275,
+          "background": "url(\"https://cdn.yoshki.com/SRA/EnglishColour/275/0/=Default.png?a=121*01$010601210=4012501060=7012@=90=@124012@=70=401$0=40125012@1230124@5501$012@05501260=6\")"
+        },
+        {
+          "src": "https://cdn.yoshki.com/SRA/EnglishColour/275/0/_Default.png",
+          "width": 275,
+          "background": "none"
+        }
+      ],
+      "verification": [
+        "https://yoshki.com/validate.aspx?083082065+069110103108105115104067111108111117114+068101102097117108116046112110103+104116116112115058047047099097112105116097108111110101115111108105099105116111114115046099111046117107047"
+      ]
+    },
+    {
+      "name": "local",
+      "url": "http://localhost:3000/",
+      "frame": "https://cdn.yoshki.com/iframe/55845r.html",
+      "referrer": "http://localhost:3000/",
+      "images": [
+        {
+          "src": "https://cdn.yoshki.com/SRA/EnglishColour/275/0/_Default.png",
+          "width": 275,
+          "background": "none"
+        },
+        {
+          "src": "https://cdn.yoshki.com/SRA/EnglishColour/275/0/-Default.png?a=121*0=7012@1$01060=70=3012@1240125@67@6@057@57@57",
+          "width": 275,
+          "background": "url(\"https://cdn.yoshki.com/SRA/EnglishColour/275/0/=Default.png?a=121*0=7012@1$01060=70=3012@1240125@67@6@057@57@57\")"
+        },
+        {
+          "src": "https://cdn.yoshki.com/SRA/EnglishColour/275/0/_Default.png",
+          "width": 275,
+          "background": "none"
+        }
+      ],
+      "verification": [
+        "https://yoshki.com/validate.aspx?083082065+069110103108105115104067111108111117114+068101102097117108116046112110103+104116116112058047047108111099097108104111115116058051048048048047"
+      ]
+    }
+  ],
+  "conclusion": "The same official full-colour English iframe is already selected in the footer. An unmodified browser comparison confirms the registered live domain displays the requested red arrow, white background and daily date; localhost displays the provider grey default badge. No iframe recolouring, static badge substitution or referrer spoofing was performed.",
+  "sources": [
+    "https://www.yoshki.co/sra/",
+    "https://www.sra.org.uk/solicitors/resources/fees/clickable-logo/"
+  ]
+}

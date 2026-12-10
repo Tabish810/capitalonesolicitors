@@ -6,15 +6,35 @@ export const site = {
   tel: '+441753382782',
   email: 'info@capitalonesolicitors.co.uk',
   whatsapp: '447577002478',
+  social: {
+    facebook: 'https://facebook.com/share/1A8YJtrLs4',
+    // Replace with the firm's profile when the client supplies it.
+    instagram: 'https://instagram.com',
+  },
   address: 'First Floor, Suite 2, Aurora House, 105 High Street, Slough, Berkshire, SL1 1DH',
   sra: 'https://www.sra.org.uk/consumers/register/organisation/?sraNumber=662798',
   disclaimer: 'This information is provided for general purposes only and does not constitute legal advice; you should book an appointment with a qualified solicitor for advice specific to your situation',
   checked: '9 December 2026',
+  // Indexing is requested by the client; it is separate from launch approval.
+  indexable: true,
   // Keep false until every item in audit/client-approval.json is approved.
   launchApproved: false,
 };
 
 export type Area = 'Immigration Law' | 'Family Law' | 'Civil Litigation' | 'Wills & Probate' | 'Motoring Law';
+export const socialPreviewImage = {
+  url: site.url + '/preview-image.png',
+  width: 1734,
+  height: 907,
+  type: 'image/png',
+  alt: 'Capital One Solicitors: family, divorce and immigration legal support in East London',
+};
+export const socialOpenGraph = {
+  type: 'website' as const,
+  locale: 'en_GB',
+  siteName: site.name,
+  images: [socialPreviewImage],
+};
 export const practices = [
  {title:'Immigration Law',slug:'immigration-solicitors',icon:'globe',description:'A new chapter, with the right guidance. Support with UK visas, settlement, appeals and complex immigration matters.',short:'Your future, across borders.',source:'https://www.gov.uk/browse/visas-immigration'},
  {title:'Family Law',slug:'family-solicitors',icon:'family',description:'Thoughtful advice for life’s most personal decisions. Divorce, arrangements for children and financial settlements.',short:'For the people who matter.',source:'https://www.gov.uk/browse/births-deaths-marriages/marriage-divorce'},

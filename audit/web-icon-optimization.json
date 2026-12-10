@@ -1,0 +1,15 @@
+{
+  "checked": "2026-12-10",
+  "sourceFavicon": "favicon.png",
+  "sourceLogo": "audit/logo-before-web-optimization.png",
+  "sourceFaviconBytes": 1074313,
+  "logoBefore": 482044,
+  "logoAfter": 34215,
+  "faviconBytes": 2226,
+  "appleTouchIconBytes": 25543,
+  "logoIntrinsicDimensions": {
+    "width": 230,
+    "height": 78
+  },
+  "note": "Same supplied artwork; original favicon and pre-optimization logo preserved. Serving dimensions and compression optimised for browser use."
+}

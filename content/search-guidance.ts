@@ -4,7 +4,7 @@ export const practiceSearchGuidance:Record<string,SearchGuidance>={
  'Immigration Law':{
   heading:'Immigration solicitors for East London and across London',
   intro:'Our immigration team welcomes enquiries from East London, Central London and across the capital. Explain whether you need help with an application, a refusal or an existing immigration decision so we can discuss the relevant support.',
-  faqs:[['What should I check when choosing an immigration lawyer near me?','Check the firm’s regulatory details, experience with your type of matter, proposed scope and costs. Capital One Solicitors welcomes enquiries from East London and across London; our registered office is in Slough, Berkshire. Ask how a consultation can be arranged before travelling.']],
+  faqs:[['What should I check when choosing an immigration lawyer near me?','Check the firm’s regulatory details, experience with your type of matter, proposed scope and costs. Capital One Solicitors welcomes enquiries from East London and across London; our registered office is in Slough, Berkshire. Ask how a consultation can be arranged before travelling.'],['Can your immigration solicitors help with a sponsorship licence?','Our immigration solicitors provide sponsorship licence advice to employers considering overseas recruitment or dealing with compliance concerns. We can discuss a UK sponsor licence application, Skilled Worker visa sponsorship in the UK and the records relevant to your business. Contact the Slough team to agree the proposed scope and costs.']],
  },
  'Family Law':{
   heading:'Family law solicitors for East London and across London',

@@ -32,7 +32,7 @@ After checking references, the imported `familycases/`, `fwarticles/`, `fwblogs/
 - Native FAQ accordions, accessible dropdown navigation, mobile menu, searchable/filterable insights and persistent WhatsApp access.
 - The homepage prioritises East London and Central London. Its five legal-issue headlines rotate every 2.5 seconds, with pause/resume, manual selection and reduced-motion support. Heading dividers use the existing brand palette.
 - The contact form validates the details and prepares a `mailto:` draft. The visitor reviews and sends it from their email app. It does not submit a form, store an enquiry or pretend that an appointment has been booked.
-- No analytics, tracking cookies, browser storage, embedded map or external font requests.
+- No first-party analytics, enquiry storage, embedded map or external font requests. The footer includes the official third-party Yoshki SRA iframe, with its provider requests disclosed on the cookie-information page.
 - Unique metadata and canonical URLs, XML sitemap, robots.txt, LegalService/WebSite/Article/BreadcrumbList JSON-LD and the required disclaimer on every page.
 
 `content/site.ts` controls contact and corporate details. `content/services.ts`, `content/locations.ts`, `content/articles.ts` and `content/legal.ts` hold the editable copy. All changes require rebuilding the export.
@@ -47,6 +47,8 @@ node scripts/check-requested-services.mjs
 node scripts/check-rendered-keywords.mjs
 node scripts/check-redirects.mjs
 node scripts/lighthouse.mjs
+# Homepage only, against a production static preview:
+# PREVIEW_URL=http://localhost:3100 npm run audit:lighthouse:home
 npm audit
 node scripts/check-launch.mjs
 ```
@@ -63,11 +65,11 @@ The exact brief path `keywords/planner.pdf` was absent. The supplied root-level 
 
 ## Publication is blocked pending approval
 
-The website is a completed development build, **not approved for launch**. All pages intentionally use `noindex`. `audit/client-approval.json` lists the exact information still required, with editable null placeholders for statistics, pricing and complaints arrangements.
+The website is a completed development build, **not approved for launch**. All 122 content pages are indexable at the client's explicit request. The 404 page remains noindex and outside the sitemap. Indexing is independent of launch approval. `audit/client-approval.json` lists the exact information still required, with editable null placeholders for statistics, pricing and complaints arrangements.
 
-Required items include actual fees and transparency disclosures, the approved complaints policy, verified statistics/review evidence or approval to omit those claims, solicitor review, contact ownership, wills/probate scope, authorised SRA digital badge and the complete legacy migration decision. An older published complaints/fee page does not establish that the client has approved current wording. Search Console/Bing verification and production redirect QA also remain outstanding.
+Required items include actual fees and transparency disclosures, the approved complaints policy, verified success-statistics evidence or approval to omit those claims, solicitor review, contact ownership, wills/probate scope, production-domain SRA badge verification and the complete legacy migration decision. An older published complaints/fee page does not establish that the client has approved current wording. Search Console/Bing verification and production redirect QA also remain outstanding.
 
-The client approved copying the existing firm?s Privacy Policy and About Us on 9 December 2026. These pages now use local static content in `content/approved-pages.json`; original snapshots and the small formatting adjustments are recorded in `audit/approved-source-pages/`. This approval does not approve the other draft pages or publication. Review hosting logs and any added third-party tools against the approved policy before launch.
+The client approved copying the existing firm's Privacy Policy and About Us on 9 December 2026. These pages now use local static content in `content/approved-pages.json`; original snapshots and the small formatting adjustments are recorded in `audit/approved-source-pages/`. This approval does not approve the other draft pages or publication. Review hosting logs and any added third-party tools against the approved policy before launch.
 
 After approvals, update the content, set `site.launchApproved` to true, rebuild, check the rendered robots metadata, apply and test host redirects, recheck registers, and perform the final host review. Do not upload draft policy notices as finished compliance pages. The actual hosting setup must serve `404.html` with HTTP 404 rather than falling back to the homepage.
 
@@ -80,3 +82,35 @@ Keep source URL, check date, reviewer and approval alongside any future numeric 
 Local duplicate comparison and targeted web spot checks were performed. They do not certify internet-wide originality. The source audit found wording overlapping the design-reference firm's material; those passages and unsupported team claims were replaced with restrained, plain-English copy. Client/solicitor review and an independent plagiarism check remain advisable before publication.
 
 The PDF rendering audit at `seo/rendered-keyword-check.csv` checks exact phrases in exported page bodies, excluding navigation, footer, scripts and side panels. All 10 targeted PDF phrases are rendered on their mapped pages. The 13 other terms remain excluded pending service/charging confirmation; they are not inserted as unsupported claims. General London marketing references now explicitly include East London, while specific Central London, West London and Slough locations retain their correct identities.
+
+## Footer and homepage SEO update (10 December 2026)
+
+The footer uses the same `public/logo.png` as the header and the original live Yoshki iframe at `https://cdn.yoshki.com/iframe/55845r.html`, displayed at the provider's 275 by 163 pixel size. The verification link and date are generated by the provider. No badge image was copied or date invented. A separate SRA register link remains available. Verification is domain-bound and must be checked on the registered production domain; localhost is not authorised by that registration. Cookie information now describes the external badge connection.
+
+The homepage has an East London title and description, canonical and social metadata, and indexable robots metadata as requested. All other content pages are now also indexable. This does not approve publication or remove the pending fees, complaints, statistics and migration requirements. Use `npm run audit:lighthouse:home` for a fresh mobile Lighthouse run and `node scripts/check-footer.mjs` for logo, iframe, register-link and viewport checks. The preview URL can be set with `PREVIEW_URL`.
+
+## Sponsorship keywords
+
+The seven client-supplied sponsorship keyword topics are recorded in `seo/sponsorship-keywords.json`, including their natural wording and target URLs. All seven blog topics were reviewed: the employer-sponsorship guide covers all seven keyword intents, the immigration-policy guide includes relevant employer examples, and the two family-visa guides briefly distinguish family sponsorship from employer sponsorship. The family-law and private-life evidence guides keep their own focus.
+
+The three relevant services, five sponsorship location pages, immigration overview and homepage service link also use suitable wording. Search phrases such as “Apply for sponsor licence UK” are written as “apply for a sponsor licence in the UK”. No repeated site-wide keyword block or hidden keyword text was added. The coverage CSV/JSON in `seo/sponsorship-keyword-coverage.*` records actual main-page text, distinguishes exact phrases from natural variants, and excludes shared navigation, footer, sidebars and scripts. These additions use the linked GOV.UK guidance and remain subject to the existing solicitor-review requirement.
+
+## Owner-approved client reviews
+
+On 10 December 2026, the client confirmed that the firm owner had authenticated the existing homepage review section and approved its reuse. The new homepage includes the Excellent / Based on 87 reviews summary and all eight displayed Google reviews immediately before Our expertise. `content/reviews.json` preserves the original names, wording, individual star counts and source dates. The carousel uses local static content, with browse buttons, full-review expansion and reduced-motion support; it does not load the Trustindex widget or reviewer photos. The source snapshot is retained in `audit/owner-approved-reviews-source.html`. This review approval does not approve unrelated numerical success claims or the full site launch.
+
+## Compact cards and blog SEO
+
+Client review cards use tighter spacing and three desktop, two tablet or one mobile card. The short Easy to reach review appears last, with the original review text preserved. On mobile, each expertise card occupies the full row.
+
+All seven articles now have distinct human-free editorial covers, descriptive alt text, responsive WebP variants, and a cover on the detail page. Their BlogPosting schema and image sitemap retain those individual covers. Generated covers illustrate each topic and do not depict actual clients or firm premises. Built-in imagegen prompts, replacement history and final paths are recorded in `audit/blog-image-generation.json`.
+
+Every content page, including every blog, uses the client-supplied `public/preview-image.png` for Open Graph and Twitter sharing previews. The shared definition in `content/site.ts` includes the absolute production URL, original 1734 by 907 pixel dimensions, image type and alt text. Route metadata preserves its own title, description and canonical URL. `npm run audit:site` checks the sharing tags on all 122 exported content pages.
+
+The homepage hero includes accessible Facebook and Instagram icon links. Their URLs are maintained in `content/site.ts`. Instagram currently points to the client-requested `https://instagram.com` placeholder until the firm's profile is supplied; it is not included as a verified organisation profile in structured data.
+
+Every blog has working jump links, three topic-specific FAQs, visible editorial update information, related services and official sources. BlogPosting, FAQPage and breadcrumb structured data reflect the visible page. No individual reviewer or original publication date was invented. The sitemap lists every content page and each blog cover, with the actual editorial modification timestamp. The 404 remains excluded. All content pages use index/follow and allow large image previews; this does not approve publication.
+
+FAQ markup describes visible content. Google retired FAQ rich results in May 2026; the FAQs are not presented as a promise of a special search appearance or ranking. Search visibility also depends on the published host, content quality and external signals.
+
+The supplied favicon artwork is served as a 32px favicon and 180px Apple touch icon, with the root source retained. The same company logo is served at 460px for its 230px display size; its pre-optimization source is retained in `audit/logo-before-web-optimization.png`. These web copies remove unnecessary image transfer while preserving the supplied designs.

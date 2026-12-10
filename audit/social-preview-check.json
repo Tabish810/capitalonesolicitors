@@ -1,0 +1,40 @@
+{
+  "checked": "2026-12-10",
+  "image": "public/preview-image.png",
+  "imageStatus": 200,
+  "contentType": "image/png",
+  "imageMatchesSuppliedSource": true,
+  "sha256": "761fd0eeb164dcb77ee0ef8cdbc21f3f5f7e70d325e53f3871b975c12de60cdd",
+  "exportedPagesVerified": 122,
+  "checks": [
+    {
+      "route": "/",
+      "status": 200,
+      "og": "https://capitalonesolicitors.co.uk/preview-image.png",
+      "twitter": "https://capitalonesolicitors.co.uk/preview-image.png",
+      "title": "East London Solicitors | Capital One Solicitors"
+    },
+    {
+      "route": "/about-us/",
+      "status": 200,
+      "og": "https://capitalonesolicitors.co.uk/preview-image.png",
+      "twitter": "https://capitalonesolicitors.co.uk/preview-image.png",
+      "title": "About Us"
+    },
+    {
+      "route": "/spouse-visa-solicitors/",
+      "status": 200,
+      "og": "https://capitalonesolicitors.co.uk/preview-image.png",
+      "twitter": "https://capitalonesolicitors.co.uk/preview-image.png",
+      "title": "Spouse and partner visas"
+    },
+    {
+      "route": "/blog/spouse-visa-application-requirements/",
+      "status": 200,
+      "og": "https://capitalonesolicitors.co.uk/preview-image.png",
+      "twitter": "https://capitalonesolicitors.co.uk/preview-image.png",
+      "title": "Spouse visa applications: relationship, finances and supporting evidence"
+    }
+  ],
+  "failures": []
+}

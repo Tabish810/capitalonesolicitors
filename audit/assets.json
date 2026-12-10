@@ -1,13 +1,79 @@
 {
-  "logo": {"source":"User-supplied logo.png","usage":"Original preserved at public/logo.png. Company logo was not replaced."},
-  "images":[
-    {"file":"public/images/london.webp","source":"https://images.unsplash.com/photo-1513635269975-59663e0ac1ad","description":"Canary Wharf and the River Thames; editorial city imagery, not an office-location claim."},
-    {"file":"public/images/office.webp","source":"https://images.unsplash.com/photo-1497366754035-f200968a6e72","description":"Illustrative contemporary workspace, not represented as a photograph of the firm's actual office."}
+  "logo": {
+    "source": "User-supplied logo.png",
+    "usage": "Supplied artwork retained. public/logo.png is a 460px-wide web copy; the pre-optimization source is saved in audit/logo-before-web-optimization.png."
+  },
+  "images": [
+    {
+      "file": "public/images/london.webp",
+      "source": "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad",
+      "description": "Canary Wharf and the River Thames; editorial city imagery, not an office-location claim."
+    },
+    {
+      "file": "public/images/office.webp",
+      "source": "https://images.unsplash.com/photo-1497366754035-f200968a6e72",
+      "description": "Illustrative contemporary workspace, not represented as a photograph of the firm's actual office."
+    },
+    {
+      "file": "public/images/blog-sponsor-licence.webp",
+      "source": "Built-in imagegen; see audit/blog-image-generation.json for the complete prompt and original output path.",
+      "description": "Distinct human-free illustrative editorial cover for blog-sponsor-licence. Not a photograph of actual clients or firm premises."
+    },
+    {
+      "file": "public/images/blog-private-family-life.webp",
+      "source": "Built-in imagegen; see audit/blog-image-generation.json for the complete prompt and original output path.",
+      "description": "Distinct human-free illustrative editorial cover for blog-private-family-life. Not a photograph of actual clients or firm premises."
+    },
+    {
+      "file": "public/images/blog-family-visa-documents.webp",
+      "source": "Built-in imagegen; see audit/blog-image-generation.json for the complete prompt and original output path.",
+      "description": "Distinct human-free illustrative editorial cover for blog-family-visa-documents. Not a photograph of actual clients or firm premises."
+    },
+    {
+      "file": "public/images/blog-immigration-policy.webp",
+      "source": "Built-in imagegen; see audit/blog-image-generation.json for the complete prompt and original output path.",
+      "description": "Distinct human-free illustrative editorial cover for blog-immigration-policy. Not a photograph of actual clients or firm premises."
+    },
+    {
+      "file": "public/images/blog-family-law-appointment.webp",
+      "source": "Built-in imagegen; see audit/blog-image-generation.json for the complete prompt and original output path.",
+      "description": "Distinct human-free illustrative editorial cover for blog-family-law-appointment. Not a photograph of actual clients or firm premises."
+    },
+    {
+      "file": "public/images/blog-long-residence-evidence.webp",
+      "source": "Built-in imagegen; see audit/blog-image-generation.json for the complete prompt and original output path.",
+      "description": "Distinct human-free illustrative editorial cover for blog-long-residence-evidence. Not a photograph of actual clients or firm premises."
+    },
+    {
+      "file": "public/images/blog-spouse-visa.webp",
+      "source": "Built-in imagegen; see audit/blog-image-generation.json for the complete prompt and original output path.",
+      "description": "Distinct human-free illustrative editorial cover for blog-spouse-visa. Not a photograph of actual clients or firm premises."
+    }
   ],
-  "imageVariants":"Locally generated WebP widths 320, 480, 640, 960 and 1300. Next Image custom loader selects static files; no runtime image service.",
-  "fonts":[
-    {"name":"Manrope","source":"https://fonts.google.com/specimen/Manrope","licence":"public/fonts/OFL-Manrope.txt"},
-    {"name":"DM Serif Display","source":"https://fonts.google.com/specimen/DM+Serif+Display","licence":"public/fonts/OFL-DMSerifDisplay.txt"}
+  "imageVariants": "Locally generated WebP widths 320, 480, 640, 960 and 1300. Next Image custom loader selects static files; no runtime image service.",
+  "fonts": [
+    {
+      "name": "Manrope",
+      "source": "https://fonts.google.com/specimen/Manrope",
+      "licence": "public/fonts/OFL-Manrope.txt"
+    },
+    {
+      "name": "DM Serif Display",
+      "source": "https://fonts.google.com/specimen/DM+Serif+Display",
+      "licence": "public/fonts/OFL-DMSerifDisplay.txt"
+    }
   ],
-  "icons":"Lucide icons plus an inline WhatsApp glyph. External images and fonts are not requested at runtime."
+  "icons": {
+    "source": "Root favicon.png supplied by the client; original unchanged.",
+    "favicon": "public/favicon.png (32 x 32 PNG)",
+    "apple": "public/apple-touch-icon.png (180 x 180 PNG)"
+  },
+  "socialPreview": {
+    "file": "public/preview-image.png",
+    "source": "Client-supplied image",
+    "usage": "Shared Open Graph and Twitter preview on every content page, including blogs.",
+    "width": 1734,
+    "height": 907,
+    "originalPreserved": true
+  }
 }

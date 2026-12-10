@@ -1,8 +1,8 @@
 {
-  "checked": "2026-12-09",
+  "checked": "2026-12-10",
   "pages": 122,
-  "linksChecked": 13729,
-  "jsonLdBlocks": 250,
+  "linksChecked": 13907,
+  "jsonLdBlocks": 257,
   "sitemapUrls": 122,
   "failures": [],
   "pageInventory": [
@@ -39,56 +39,56 @@
       "title": "Family visa applications: getting your documents in order | Capital One Solicitors",
       "description": "A clear, consistent set of documents helps explain your family circumstances. The evidence you need depends on the particular route and your immigration histo",
       "canonical": "https://capitalonesolicitors.co.uk/blog/family-visa-documents/",
-      "words": 344
+      "words": 655
     },
     {
       "route": "/blog/",
       "title": "Legal Blogs & Guides for East London | Capital One Solicitors",
       "description": "Read our legal blogs and guides on family law and UK immigration for East London and across London, with links to relevant services and official information.",
       "canonical": "https://capitalonesolicitors.co.uk/blog/",
-      "words": 298
+      "words": 293
     },
     {
       "route": "/blog/preparing-a-uk-sponsor-licence-application/",
       "title": "Preparing for a UK sponsor licence application | Capital One Solicitors",
-      "description": "Hiring overseas workers involves more than an application form. Start by understanding the role you want to fill and the responsibilities your business may ta",
+      "description": "UK sponsorship licence solicitors can help employers prepare for overseas recruitment. Start with the proposed role, supporting records and sponsor duties.",
       "canonical": "https://capitalonesolicitors.co.uk/blog/preparing-a-uk-sponsor-licence-application/",
-      "words": 374
+      "words": 800
     },
     {
       "route": "/blog/preparing-for-family-law-advice/",
       "title": "Your first family law appointment: where to begin | Capital One Solicitors",
       "description": "When family life changes, it can be difficult to know which question to ask first. A short account of what has happened is enough to begin a useful conversati",
       "canonical": "https://capitalonesolicitors.co.uk/blog/preparing-for-family-law-advice/",
-      "words": 346
+      "words": 626
     },
     {
       "route": "/blog/private-and-family-life-applications/",
       "title": "Private life and family life: understanding the different routes | Capital One Solicitors",
       "description": "Your relationships and time in the UK can be relevant to an immigration application, but private-life and family routes should not be treated as a single set ",
       "canonical": "https://capitalonesolicitors.co.uk/blog/private-and-family-life-applications/",
-      "words": 367
+      "words": 611
     },
     {
       "route": "/blog/private-life-long-residence-evidence/",
       "title": "The 20-year private-life rule: what to check | Capital One Solicitors",
       "description": "Long residence can be relevant to a private-life application, but the evidence and the particular route need careful assessment. An application is not an auto",
       "canonical": "https://capitalonesolicitors.co.uk/blog/private-life-long-residence-evidence/",
-      "words": 382
+      "words": 652
     },
     {
       "route": "/blog/responding-to-immigration-policy-changes/",
       "title": "What to check when immigration guidance changes | Capital One Solicitors",
       "description": "A headline about new immigration rules does not explain how a change affects your application. Check the actual guidance, the effective date and any transitio",
       "canonical": "https://capitalonesolicitors.co.uk/blog/responding-to-immigration-policy-changes/",
-      "words": 343
+      "words": 704
     },
     {
       "route": "/blog/spouse-visa-application-requirements/",
       "title": "Spouse visa applications: relationship, finances and supporting evidence | Capital One Solicitors",
       "description": "A spouse visa application needs a clear account of your relationship and the evidence required for your circumstances. Start by checking the relevant route an",
       "canonical": "https://capitalonesolicitors.co.uk/blog/spouse-visa-application-requirements/",
-      "words": 365
+      "words": 660
     },
     {
       "route": "/boundary-disputes/",
@@ -177,9 +177,9 @@
     {
       "route": "/cookie-policy/",
       "title": "Cookie information | Capital One Solicitors",
-      "description": "A simple website with no advertising or analytics cookies.",
+      "description": "Information about website storage, external services and the SRA digital badge.",
       "canonical": "https://capitalonesolicitors.co.uk/cookie-policy/",
-      "words": 144
+      "words": 195
     },
     {
       "route": "/debt-recovery-claims/",
@@ -368,7 +368,7 @@
       "title": "Immigration Law | Capital One Solicitors",
       "description": "A new chapter, with the right guidance. Support with UK visas, settlement, appeals and complex immigration matters.",
       "canonical": "https://capitalonesolicitors.co.uk/immigration-solicitors/",
-      "words": 1207
+      "words": 1263
     },
     {
       "route": "/immigration-solicitors-in-central-london/",
@@ -400,10 +400,10 @@
     },
     {
       "route": "/",
-      "title": "Solicitors for East London & Central London",
-      "description": "Legal support for East London, Central London and across London. Immigration, family law, civil litigation and wills and probate enquiries. Registered office in Slough.",
+      "title": "East London Solicitors | Capital One Solicitors",
+      "description": "Legal advice for East London, Central London and across London. Immigration, family law, civil litigation and wills enquiries. Registered office in Slough.",
       "canonical": "https://capitalonesolicitors.co.uk/",
-      "words": 790
+      "words": 1176
     },
     {
       "route": "/injunctions/",
@@ -606,7 +606,7 @@
       "title": "Regulatory information | Capital One Solicitors",
       "description": "The firm’s registered identity and official register links.",
       "canonical": "https://capitalonesolicitors.co.uk/regulatory-information/",
-      "words": 153
+      "words": 197
     },
     {
       "route": "/repudiatory-breach-of-contract/",
@@ -627,7 +627,7 @@
       "title": "Legal support for life’s important moments. | Capital One Solicitors",
       "description": "Explore our practice areas and find the support that fits your circumstances.",
       "canonical": "https://capitalonesolicitors.co.uk/services/",
-      "words": 276
+      "words": 277
     },
     {
       "route": "/services-contract-disputes/",
@@ -729,52 +729,52 @@
     },
     {
       "route": "/sponsor-licence-applications/",
-      "title": "Sponsor licence applications and compliance | Capital One Solicitors",
-      "description": "Recruiting overseas workers may require an employer sponsor licence. We help businesses consider their proposed recruitment, supporting documents and the resp",
+      "title": "UK sponsor licence applications and compliance | Capital One Solicitors",
+      "description": "Our UK sponsorship licence solicitors help businesses prepare a UK sponsor licence application, review supporting records and understand ongoing sponsor dutie",
       "canonical": "https://capitalonesolicitors.co.uk/sponsor-licence-applications/",
-      "words": 421
+      "words": 424
     },
     {
       "route": "/sponsor-licence-revocation/",
       "title": "Sponsor licence revocation | Capital One Solicitors",
-      "description": "A sponsor licence problem can affect a business and its sponsored workers. We help employers understand the Home Office concerns and consider the next steps i",
+      "description": "Sponsor licence compliance in the UK matters after approval. If the Home Office raises concerns, we help employers review the correspondence, records and poss",
       "canonical": "https://capitalonesolicitors.co.uk/sponsor-licence-revocation/",
-      "words": 404
+      "words": 403
     },
     {
       "route": "/sponsorship-licence-solicitors-birmingham/",
       "title": "Sponsor licence advice for businesses in Birmingham | Capital One Solicitors",
-      "description": "A Birmingham business considering sponsorship needs to plan who will be responsible for the licence and the associated records. Our registered office is in Sl",
+      "description": "For a Birmingham employer preparing a UK sponsor licence application, deciding who will manage sponsorship is an early step. Our registered office is in Sloug",
       "canonical": "https://capitalonesolicitors.co.uk/sponsorship-licence-solicitors-birmingham/",
-      "words": 462
+      "words": 468
     },
     {
       "route": "/sponsorship-licence-solicitors-london/",
       "title": "Sponsor licence advice for East London and across London | Capital One Solicitors",
-      "description": "If your business is in East London or elsewhere in London, identify the role before recruiting from overseas and check whether a sponsored work route is appro",
+      "description": "If you are comparing sponsor licence lawyers in London, our Slough-based team welcomes enquiries from businesses in East London and across the capital. Start ",
       "canonical": "https://capitalonesolicitors.co.uk/sponsorship-licence-solicitors-london/",
       "words": 501
     },
     {
       "route": "/sponsorship-licence-solicitors-manchester/",
       "title": "Sponsor licence advice for businesses in Manchester | Capital One Solicitors",
-      "description": "For a Manchester business looking to recruit internationally, the intended role and the employer’s position need to be considered together. Our team handles e",
+      "description": "For a Manchester business considering Skilled Worker visa sponsorship in the UK, the intended role and the employer’s position need to be considered together.",
       "canonical": "https://capitalonesolicitors.co.uk/sponsorship-licence-solicitors-manchester/",
-      "words": 458
+      "words": 467
     },
     {
       "route": "/sponsorship-licence-solicitors-slough/",
       "title": "Sponsor licence advice for businesses in Slough | Capital One Solicitors",
-      "description": "Businesses in Slough can contact our High Street office to discuss a sponsor licence enquiry. Please arrange an appointment before visiting.",
+      "description": "If you plan to apply for a sponsor licence in the UK, contact our Slough High Street office to discuss your business and the proposed recruitment. Please arra",
       "canonical": "https://capitalonesolicitors.co.uk/sponsorship-licence-solicitors-slough/",
-      "words": 441
+      "words": 469
     },
     {
       "route": "/sponsorship-licence-solicitors-southall/",
       "title": "Sponsor licence advice for businesses in Southall | Capital One Solicitors",
-      "description": "If your Southall business is considering overseas recruitment, start with a clear picture of the organisation and the work you need someone to do.",
+      "description": "Our UK sponsorship licence solicitors welcome enquiries from Southall employers considering overseas recruitment. Start with a clear picture of the organisati",
       "canonical": "https://capitalonesolicitors.co.uk/sponsorship-licence-solicitors-southall/",
-      "words": 438
+      "words": 452
     },
     {
       "route": "/spouse-visa-solicitors/",
@@ -842,9 +842,9 @@
     {
       "route": "/uk-work-visas/",
       "title": "UK work visa applications | Capital One Solicitors",
-      "description": "A work visa application involves both the proposed role and your personal circumstances. We help you consider the relevant route, employer documents and evide",
+      "description": "Skilled Worker visa sponsorship in the UK involves the employer, the proposed role and the worker’s own application. We help you review the relevant route and",
       "canonical": "https://capitalonesolicitors.co.uk/uk-work-visas/",
-      "words": 406
+      "words": 415
     },
     {
       "route": "/unfair-contract-terms/",

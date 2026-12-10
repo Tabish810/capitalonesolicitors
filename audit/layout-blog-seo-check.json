@@ -1,0 +1,458 @@
+{
+  "checked": "2026-12-10",
+  "blogs": 7,
+  "uniqueImageFiles": 7,
+  "faqTotal": 21,
+  "viewportChecks": 40,
+  "checks": [
+    {
+      "width": 320,
+      "route": "/",
+      "overflow": false,
+      "gridWidth": 280,
+      "cardWidths": [
+        280,
+        280,
+        280,
+        280
+      ],
+      "lastReview": "Easy to reach...",
+      "reviewCardHeight": 282.390625
+    },
+    {
+      "width": 320,
+      "route": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 320,
+      "route": "/blog/private-and-family-life-applications/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 320,
+      "route": "/blog/family-visa-documents/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 320,
+      "route": "/blog/responding-to-immigration-policy-changes/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 320,
+      "route": "/blog/preparing-for-family-law-advice/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 320,
+      "route": "/blog/private-life-long-residence-evidence/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 320,
+      "route": "/blog/spouse-visa-application-requirements/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 390,
+      "route": "/",
+      "overflow": false,
+      "gridWidth": 350,
+      "cardWidths": [
+        350,
+        350,
+        350,
+        350
+      ],
+      "lastReview": "Easy to reach...",
+      "reviewCardHeight": 282.390625
+    },
+    {
+      "width": 390,
+      "route": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 390,
+      "route": "/blog/private-and-family-life-applications/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 390,
+      "route": "/blog/family-visa-documents/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 390,
+      "route": "/blog/responding-to-immigration-policy-changes/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 390,
+      "route": "/blog/preparing-for-family-law-advice/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 390,
+      "route": "/blog/private-life-long-residence-evidence/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 390,
+      "route": "/blog/spouse-visa-application-requirements/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 760,
+      "route": "/",
+      "overflow": false,
+      "gridWidth": 720,
+      "cardWidths": [
+        720,
+        720,
+        720,
+        720
+      ],
+      "lastReview": "Easy to reach...",
+      "reviewCardHeight": 282.390625
+    },
+    {
+      "width": 760,
+      "route": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 760,
+      "route": "/blog/private-and-family-life-applications/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 760,
+      "route": "/blog/family-visa-documents/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 760,
+      "route": "/blog/responding-to-immigration-policy-changes/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 760,
+      "route": "/blog/preparing-for-family-law-advice/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 760,
+      "route": "/blog/private-life-long-residence-evidence/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 760,
+      "route": "/blog/spouse-visa-application-requirements/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1024,
+      "route": "/",
+      "overflow": false,
+      "gridWidth": 952,
+      "cardWidths": [
+        223,
+        223,
+        223,
+        223
+      ],
+      "lastReview": "Easy to reach...",
+      "reviewCardHeight": 275.390625
+    },
+    {
+      "width": 1024,
+      "route": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1024,
+      "route": "/blog/private-and-family-life-applications/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1024,
+      "route": "/blog/family-visa-documents/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1024,
+      "route": "/blog/responding-to-immigration-policy-changes/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1024,
+      "route": "/blog/preparing-for-family-law-advice/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1024,
+      "route": "/blog/private-life-long-residence-evidence/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1024,
+      "route": "/blog/spouse-visa-application-requirements/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1440,
+      "route": "/",
+      "overflow": false,
+      "gridWidth": 1240,
+      "cardWidths": [
+        295,
+        295,
+        295,
+        295
+      ],
+      "lastReview": "Easy to reach...",
+      "reviewCardHeight": 275.390625
+    },
+    {
+      "width": 1440,
+      "route": "/blog/preparing-a-uk-sponsor-licence-application/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1440,
+      "route": "/blog/private-and-family-life-applications/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1440,
+      "route": "/blog/family-visa-documents/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1440,
+      "route": "/blog/responding-to-immigration-policy-changes/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1440,
+      "route": "/blog/preparing-for-family-law-advice/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1440,
+      "route": "/blog/private-life-long-residence-evidence/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    },
+    {
+      "width": 1440,
+      "route": "/blog/spouse-visa-application-requirements/",
+      "overflow": false,
+      "faqCount": 3,
+      "coverLoaded": true,
+      "jumpLinkWorks": true,
+      "faqOpens": true
+    }
+  ],
+  "blogChecks": [
+    {
+      "slug": "preparing-a-uk-sponsor-licence-application",
+      "image": "blog-sponsor-licence",
+      "imageHash": "f78f023fde84179416dd0865c5d0a27e13a2974be2099e3eb2d177c9ebcd5d1d",
+      "faqCount": 3,
+      "jumpLinks": 7,
+      "indexable": true
+    },
+    {
+      "slug": "private-and-family-life-applications",
+      "image": "blog-private-family-life",
+      "imageHash": "d649f1cacc8539e5aa41a072e754d3cdcc845293fea8ba72f7d3ef7c3b5cc7fb",
+      "faqCount": 3,
+      "jumpLinks": 6,
+      "indexable": true
+    },
+    {
+      "slug": "family-visa-documents",
+      "image": "blog-family-visa-documents",
+      "imageHash": "1be620639d9a7f6ac077a63ab18ff66c1d9fbabd0a428391aa4bede8c741383b",
+      "faqCount": 3,
+      "jumpLinks": 6,
+      "indexable": true
+    },
+    {
+      "slug": "responding-to-immigration-policy-changes",
+      "image": "blog-immigration-policy",
+      "imageHash": "d9d836a87bac78276fa67f8b32e35cbd230e9dc2b9150455fe3415c2e0fc2342",
+      "faqCount": 3,
+      "jumpLinks": 7,
+      "indexable": true
+    },
+    {
+      "slug": "preparing-for-family-law-advice",
+      "image": "blog-family-law-appointment",
+      "imageHash": "637fa37dd1317fb874e28a51aeb177f06793158cf1d482c7b65b4f0ee1a4585e",
+      "faqCount": 3,
+      "jumpLinks": 6,
+      "indexable": true
+    },
+    {
+      "slug": "private-life-long-residence-evidence",
+      "image": "blog-long-residence-evidence",
+      "imageHash": "be7658880d37d73af7a2fff3af94848b36d7bc98b6d205d489e8fda352f749d4",
+      "faqCount": 3,
+      "jumpLinks": 6,
+      "indexable": true
+    },
+    {
+      "slug": "spouse-visa-application-requirements",
+      "image": "blog-spouse-visa",
+      "imageHash": "3eb4d9bc104dbc97b97869ec4e7313ba5a6c49ef23633526c05c6338ae601c84",
+      "faqCount": 3,
+      "jumpLinks": 7,
+      "indexable": true
+    }
+  ],
+  "failures": [],
+  "notes": [
+    "All content pages are indexable; 404 remains excluded.",
+    "Review text preserved; Easy to reach is last.",
+    "FAQ markup describes visible content; no Google FAQ rich-result or ranking guarantee is made."
+  ]
+}

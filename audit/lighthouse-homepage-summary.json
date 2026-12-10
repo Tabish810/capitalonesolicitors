@@ -1,0 +1,124 @@
+{
+  "checked": "2026-12-10",
+  "note": "Local production static export. All content pages are indexable at the client request; error pages remain noindex. Each page records its own measurement date. INP requires real interaction or field data; TBT is not INP.",
+  "pages": [
+    {
+      "page": "/",
+      "checked": "2026-12-10",
+      "device": "Mobile (Lighthouse default simulated throttling)",
+      "scores": {
+        "performance": 76,
+        "accessibility": 100,
+        "best-practices": 100,
+        "seo": 100
+      },
+      "metrics": {
+        "first-contentful-paint": "1.2 s",
+        "largest-contentful-paint": "3.7 s",
+        "total-blocking-time": "520 ms",
+        "cumulative-layout-shift": "0",
+        "speed-index": "1.3 s"
+      },
+      "seoAudits": [
+        {
+          "id": "document-title",
+          "title": "Document has a `<title>` element",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "image-alt",
+          "title": "Image elements have `[alt]` attributes",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "meta-description",
+          "title": "Document has a meta description",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "http-status-code",
+          "title": "Page has successful HTTP status code",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "link-text",
+          "title": "Links have descriptive text",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "crawlable-anchors",
+          "title": "Links are crawlable",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "is-crawlable",
+          "title": "Page isn’t blocked from indexing",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "robots-txt",
+          "title": "robots.txt is valid",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "hreflang",
+          "title": "Document has a valid `hreflang`",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "canonical",
+          "title": "Document has a valid `rel=canonical`",
+          "score": 1,
+          "mode": "binary"
+        },
+        {
+          "id": "structured-data",
+          "title": "Structured data is valid",
+          "score": null,
+          "mode": "manual"
+        }
+      ],
+      "failedAudits": [
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimize main-thread work",
+          "score": 0
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0
+        },
+        {
+          "id": "legacy-javascript-insight",
+          "title": "Legacy JavaScript",
+          "score": 0
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0
+        }
+      ]
+    }
+  ]
+}

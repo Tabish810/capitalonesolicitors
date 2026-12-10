@@ -90,7 +90,7 @@
       "requestedService": "Sponsor licence revocation",
       "url": "/sponsor-licence-revocation/",
       "inHeader": true,
-      "words": 404,
+      "words": 403,
       "status": "Present"
     },
     {
@@ -162,7 +162,7 @@
       "requestedService": "UK work visas",
       "url": "/uk-work-visas/",
       "inHeader": true,
-      "words": 406,
+      "words": 415,
       "status": "Present"
     },
     {

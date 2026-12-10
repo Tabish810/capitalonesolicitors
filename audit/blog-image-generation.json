@@ -1,0 +1,126 @@
+{
+  "createdOn": "2026-12-10",
+  "tool": "Built-in imagegen",
+  "usage": "Human-free illustrative editorial blog covers; not photographs of actual clients or firm offices.",
+  "images": [
+    {
+      "name": "blog-sponsor-licence",
+      "prompt": "Create one premium photorealistic editorial blog cover for a British solicitors website. Wide landscape composition, about 16:9. Muted teal, stone and warm neutral palette, natural daylight, realistic materials, quiet professional mood. No words, letters, labels, logos, watermarks, identifiable clients, real legal documents or readable personal information. Illustrative scene, not a photo of the actual firm. Keep the main subject comfortably inside a central crop for responsive thumbnails. An employer's recruitment planning desk in a modern British office: blank business folders, understated laptop showing only abstract shapes, pen and a neat notebook; soft city buildings through a window. Focus on business preparation, no people.",
+      "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-4b3ecf49-ff59-448c-8656-7c94d92d1ad6.png",
+      "file": "public/images/blog-sponsor-licence.webp",
+      "variants": [
+        320,
+        480,
+        640,
+        960,
+        1300
+      ]
+    },
+    {
+      "name": "blog-private-family-life",
+      "prompt": "Use case: photorealistic-natural. Create a premium editorial blog cover for a British solicitors website. Wide landscape 16:9 composition, central subjects safe for responsive cropping. Muted teal, stone and warm neutral colours, realistic textures and soft natural daylight. Absolutely no humans, people, faces, hands, body parts, silhouettes, human reflections or human photographs anywhere. No text, letters, logos, watermarks or readable personal information. Subject: a quiet leafy London residential canal path with traditional townhouses, a stone bridge and moored narrowboats, entirely empty. A sense of roots, belonging and settled everyday life in the UK. Natural architectural photography, no staged desk objects.",
+      "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-9f77844d-548e-4252-b026-a533110bc468.png",
+      "file": "public/images/blog-private-family-life.webp",
+      "variants": [
+        320,
+        480,
+        640,
+        960,
+        1300
+      ],
+      "previousVersions": [
+        {
+          "prompt": "Create one premium photorealistic editorial blog cover for a British solicitors website. Wide landscape composition, about 16:9. Muted teal, stone and warm neutral palette, natural daylight, realistic materials, quiet professional mood. No words, letters, labels, logos, watermarks, identifiable clients, real legal documents or readable personal information. Illustrative scene, not a photo of the actual firm. Keep the main subject comfortably inside a central crop for responsive thumbnails. A fictional family of two adults and one school-age child seen from behind walking along a leafy London neighbourhood canal path. A warm sense of roots, belonging and everyday life, natural candid composition, faces not identifiable.",
+          "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-f1806833-25cd-4f2c-ac31-ac1475a60438.png",
+          "replacedOn": "2026-12-10",
+          "reason": "Client requested covers without humans."
+        }
+      ],
+      "constraints": "No people, hands, body parts, human reflections or portraits."
+    },
+    {
+      "name": "blog-family-visa-documents",
+      "prompt": "Create one premium photorealistic editorial blog cover for a British solicitors website. Wide landscape composition, about 16:9. Muted teal, stone and warm neutral palette, natural daylight, realistic materials, quiet professional mood. No words, letters, labels, logos, watermarks, identifiable clients, real legal documents or readable personal information. Illustrative scene, not a photo of the actual firm. Keep the main subject comfortably inside a central crop for responsive thumbnails. Overhead still life of two plain navy passport-shaped booklets with no text or emblem, a tidy stack of blank application paperwork, a document wallet and a pen on a pale wooden table. Focus on preparing family immigration documents, no people.",
+      "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-b8651342-30cc-4278-89b8-b6969e3762f9.png",
+      "file": "public/images/blog-family-visa-documents.webp",
+      "variants": [
+        320,
+        480,
+        640,
+        960,
+        1300
+      ]
+    },
+    {
+      "name": "blog-immigration-policy",
+      "prompt": "Create one premium photorealistic editorial blog cover for a British solicitors website. Wide landscape composition, about 16:9. Muted teal, stone and warm neutral palette, natural daylight, realistic materials, quiet professional mood. No words, letters, labels, logos, watermarks, identifiable clients, real legal documents or readable personal information. Illustrative scene, not a photo of the actual firm. Keep the main subject comfortably inside a central crop for responsive thumbnails. A distinct exterior editorial photograph of the Palace of Westminster and Elizabeth Tower in London, viewed across the river in soft overcast morning light. Stone buildings, quiet water and subtle teal tones, no prominent people, flags or signs.",
+      "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-ecff9a51-36ff-4b48-a4cc-2880c06c13f4.png",
+      "file": "public/images/blog-immigration-policy.webp",
+      "variants": [
+        320,
+        480,
+        640,
+        960,
+        1300
+      ]
+    },
+    {
+      "name": "blog-family-law-appointment",
+      "prompt": "Use case: photorealistic-natural. Create a premium editorial blog cover for a British solicitors website. Wide landscape 16:9 composition, central subjects safe for responsive cropping. Muted teal, stone and warm neutral colours, realistic textures and soft natural daylight. Absolutely no humans, people, faces, hands, body parts, silhouettes, human reflections or human photographs anywhere. No text, letters, logos, watermarks or readable personal information. Subject: an entirely empty, welcoming solicitor consultation room with two upholstered chairs facing each other across a small pale wood meeting table, a closed notebook, pen and glass of water. Soft window light, a discreet plant, calm professional setting. No artwork depicting people.",
+      "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-c5b2cb90-b915-4e2e-a826-e9d93bba877b.png",
+      "file": "public/images/blog-family-law-appointment.webp",
+      "variants": [
+        320,
+        480,
+        640,
+        960,
+        1300
+      ],
+      "previousVersions": [
+        {
+          "prompt": "Create one premium photorealistic editorial blog cover for a British solicitors website. Wide landscape composition, about 16:9. Muted teal, stone and warm neutral palette, natural daylight, realistic materials, quiet professional mood. No words, letters, labels, logos, watermarks, identifiable clients, real legal documents or readable personal information. Illustrative scene, not a photo of the actual firm. Keep the main subject comfortably inside a central crop for responsive thumbnails. A calm first legal consultation shown as a close view of three adult hands around an uncluttered office meeting table with a notebook and a glass of water. One adviser and an adult client, no visible faces, natural light and reassuring atmosphere.",
+          "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-c3fd5c58-30ad-442b-9524-102990529dfa.png",
+          "replacedOn": "2026-12-10",
+          "reason": "Client requested covers without humans."
+        }
+      ],
+      "constraints": "No people, hands, body parts, human reflections or portraits."
+    },
+    {
+      "name": "blog-long-residence-evidence",
+      "prompt": "Create one premium photorealistic editorial blog cover for a British solicitors website. Wide landscape composition, about 16:9. Muted teal, stone and warm neutral palette, natural daylight, realistic materials, quiet professional mood. No words, letters, labels, logos, watermarks, identifiable clients, real legal documents or readable personal information. Illustrative scene, not a photo of the actual firm. Keep the main subject comfortably inside a central crop for responsive thumbnails. A residence-history archive arranged on a desk: several closed kraft document folders, blank household correspondence, an unmarked calendar and a small set of home keys. Focus on organising evidence over time, no passports, no people, no readable text.",
+      "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-bd7eed82-a390-4555-bebd-5e1c288ab66c.png",
+      "file": "public/images/blog-long-residence-evidence.webp",
+      "variants": [
+        320,
+        480,
+        640,
+        960,
+        1300
+      ]
+    },
+    {
+      "name": "blog-spouse-visa",
+      "prompt": "Use case: photorealistic-natural. Create a premium editorial blog cover for a British solicitors website. Wide landscape 16:9 composition, central subjects safe for responsive cropping. Muted teal, stone and warm neutral colours, realistic textures and soft natural daylight. Absolutely no humans, people, faces, hands, body parts, silhouettes, human reflections or human photographs anywhere. No text, letters, logos, watermarks or readable personal information. Subject: an overhead still life on a warm pale kitchen table, two plain closed navy passport-shaped booklets without writing or emblems, a closed teal document wallet, two ceramic mugs and two simple gold wedding rings on a small stone dish. Warm home daylight, understated houseplant at the edge. Distinct intimate still-life composition about partnership and preparing a spouse visa, no humans.",
+      "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-f78e2908-198c-4857-bc0c-efc4afe411da.png",
+      "file": "public/images/blog-spouse-visa.webp",
+      "variants": [
+        320,
+        480,
+        640,
+        960,
+        1300
+      ],
+      "previousVersions": [
+        {
+          "prompt": "Create one premium photorealistic editorial blog cover for a British solicitors website. Wide landscape composition, about 16:9. Muted teal, stone and warm neutral palette, natural daylight, realistic materials, quiet professional mood. No words, letters, labels, logos, watermarks, identifiable clients, real legal documents or readable personal information. Illustrative scene, not a photo of the actual firm. Keep the main subject comfortably inside a central crop for responsive thumbnails. Two fictional adult partners sitting together at their kitchen table, seen from the side and behind, thoughtfully reviewing a blank document folder. A warm ordinary home with a small houseplant, morning sunlight and a supportive partnership, no visible identifiable faces.",
+          "sourcePath": "C:\\Users\\Tabish\\.codex\\generated_images\\01a25ad8-ed27-7541-b7b4-45234248cc5b\\exec-cbd3151c-e868-40b6-bfc8-0b7328b63a1c.png",
+          "replacedOn": "2026-12-10",
+          "reason": "Client requested covers without humans."
+        }
+      ],
+      "constraints": "No people, hands, body parts, human reflections or portraits."
+    }
+  ],
+  "lastUpdatedOn": "2026-12-10"
+}

@@ -1,0 +1,56 @@
+{
+  "source": "Client-supplied sponsorship keywords, 10 December 2026",
+  "approach": "Use relevant visible content and natural grammatical variants. No site-wide keyword block, hidden text, invented search volumes or unrelated family/civil page targeting.",
+  "keywords": [
+    {
+      "keyword": "UK sponsorship licence solicitors",
+      "phrases": ["UK sponsorship licence solicitors"],
+      "targetUrl": "/sponsor-licence-applications/"
+    },
+    {
+      "keyword": "Sponsor licence UK application",
+      "phrases": ["UK sponsor licence application"],
+      "targetUrl": "/blog/preparing-a-uk-sponsor-licence-application/"
+    },
+    {
+      "keyword": "Skilled Worker visa sponsorship UK",
+      "phrases": ["Skilled Worker visa sponsorship in the UK"],
+      "targetUrl": "/uk-work-visas/"
+    },
+    {
+      "keyword": "Immigration solicitors sponsorship licence",
+      "phrases": ["Immigration solicitors for sponsorship licence advice", "immigration solicitors provide sponsorship licence advice"],
+      "targetUrl": "/blog/preparing-a-uk-sponsor-licence-application/"
+    },
+    {
+      "keyword": "Sponsor licence compliance UK",
+      "phrases": ["Sponsor licence compliance in the UK"],
+      "targetUrl": "/sponsor-licence-revocation/"
+    },
+    {
+      "keyword": "Apply for sponsor licence UK",
+      "phrases": ["apply for a sponsor licence in the UK", "applying for a sponsor licence in the UK"],
+      "targetUrl": "/blog/preparing-a-uk-sponsor-licence-application/"
+    },
+    {
+      "keyword": "Sponsor licence lawyers London",
+      "phrases": ["sponsor licence lawyers in London", "sponsor licence lawyers for London", "Sponsor licence lawyers for East London"],
+      "targetUrl": "/sponsorship-licence-solicitors-london/"
+    }
+  ],
+  "blogReview": [
+    {"slug":"preparing-a-uk-sponsor-licence-application","updated":true,"reason":"Primary employer sponsorship guide; all seven keyword intents are relevant."},
+    {"slug":"responding-to-immigration-policy-changes","updated":true,"reason":"Sponsored-work and sponsor-compliance examples fit the guidance-change topic."},
+    {"slug":"family-visa-documents","updated":true,"reason":"Brief distinction between family sponsorship and employer sponsorship prevents use of the wrong checklist."},
+    {"slug":"spouse-visa-application-requirements","updated":true,"reason":"Brief family-versus-employer sponsorship clarification; no employer application instructions added to the spouse route."},
+    {"slug":"private-and-family-life-applications","updated":false,"reason":"Private-life and family residence assessment; employer keywords would distract from the topic."},
+    {"slug":"private-life-long-residence-evidence","updated":false,"reason":"Residence evidence guide; employer sponsorship keywords are not relevant."},
+    {"slug":"preparing-for-family-law-advice","updated":false,"reason":"Family law appointment guidance; employer sponsorship keywords are not relevant."}
+  ],
+  "officialSources": [
+    "https://www.gov.uk/uk-visa-sponsorship-employers",
+    "https://www.gov.uk/uk-visa-sponsorship-employers/your-responsibilities",
+    "https://www.gov.uk/skilled-worker-visa",
+    "https://www.gov.uk/uk-family-visa"
+  ]
+}

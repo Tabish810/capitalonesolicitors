@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {load} from 'cheerio';
+import {socialPreviewImage} from '../content/site.ts';
 const root=path.resolve('out');const files=[];
 function walk(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,entry.name);if(entry.isDirectory())walk(p);else if(entry.name.endsWith('.html'))files.push(p)}}walk(root);
 const failures=[];const titles=new Map();const descriptions=new Map();let links=0,schemas=0;const pages=[];
@@ -11,13 +12,23 @@ for(const f of files){const relative=path.relative(root,f).replaceAll('\\','/');
  if(!description||descriptions.has(description))failures.push(`${route}: missing/duplicate description with ${descriptions.get(description)}`);descriptions.set(description,route);
  if(canonical!=='https://capitalonesolicitors.co.uk'+route)failures.push(`${route}: incorrect canonical ${canonical}`);
  if(!$('meta[property="og:title"]').length||!$('meta[property="og:description"]').length)failures.push(`${route}: Open Graph fields missing`);
+ if($('meta[property="og:image"]').attr('content')!==socialPreviewImage.url||$('meta[name="twitter:image"]').attr('content')!==socialPreviewImage.url)failures.push(`${route}: client-supplied sharing preview missing`);
+ if($('meta[property="og:image:width"]').attr('content')!==String(socialPreviewImage.width)||$('meta[property="og:image:height"]').attr('content')!==String(socialPreviewImage.height)||$('meta[property="og:image:alt"]').attr('content')!==socialPreviewImage.alt)failures.push(`${route}: sharing preview dimensions or alt text incorrect`);
+ if($('meta[name="twitter:card"]').attr('content')!=='summary_large_image')failures.push(`${route}: large social preview card missing`);
+ if(!fs.existsSync(path.join(root,new URL(socialPreviewImage.url).pathname)))failures.push(`${route}: sharing preview file missing from export`);
  if(!$('body').text().includes(disclaimer))failures.push(`${route}: missing disclaimer`);
  if(!$('a[aria-label*="WhatsApp"]').length)failures.push(`${route}: missing WhatsApp link`);
- if(!$('meta[name=robots]').attr('content')?.includes('noindex'))failures.push(`${route}: development indexing guard missing`);
- $('img').each((_,e)=>{if($(e).attr('alt')===undefined)failures.push(`${route}: image missing alt`)});
+ const robots=$('meta[name=robots]').attr('content')||'';if(!/(^|,\s*)index(,|$)/.test(robots)||robots.includes('noindex'))failures.push(`${route}: content page must be indexable as requested by the client`);
+ $('img').each((_,e)=>{
+  if($(e).attr('alt')===undefined)failures.push(`${route}: image missing alt`);
+  const sources=[$(e).attr('src'),...($(e).attr('srcset')||'').split(',').map(item=>item.trim().split(/\s+/)[0])];
+  for(const src of new Set(sources.filter(Boolean)))if(src.startsWith('/')&&!fs.existsSync(path.join(root,new URL(src,'https://capitalonesolicitors.co.uk').pathname)))failures.push(`${route}: image asset missing ${src}`);
+ });
  $('script[type="application/ld+json"]').each((_,e)=>{try{JSON.parse($(e).text());schemas++}catch{failures.push(`${route}: invalid JSON-LD`)}});
- $('a[href]').each((_,e)=>{const href=$(e).attr('href');if(!href||!href.startsWith('/'))return;links++;const u=new URL(href,'https://capitalonesolicitors.co.uk');let target=path.join(root,decodeURIComponent(u.pathname));if(fs.existsSync(target)&&fs.statSync(target).isDirectory())target=path.join(target,'index.html');if(!fs.existsSync(target))failures.push(`${route}: broken local link ${href}`);else if(u.hash&&target.endsWith('.html')){const t=load(fs.readFileSync(target,'utf8'));if(!t(`[id="${decodeURIComponent(u.hash.slice(1))}"]`).length)failures.push(`${route}: broken anchor ${href}`)}});
+ $('a[href]').each((_,e)=>{const href=$(e).attr('href');if(!href||(!href.startsWith('/')&&!href.startsWith('#')))return;links++;const u=new URL(href,'https://capitalonesolicitors.co.uk'+route);let target=path.join(root,decodeURIComponent(u.pathname));if(fs.existsSync(target)&&fs.statSync(target).isDirectory())target=path.join(target,'index.html');if(!fs.existsSync(target))failures.push(`${route}: broken local link ${href}`);else if(u.hash&&target.endsWith('.html')){const t=load(fs.readFileSync(target,'utf8'));if(!t(`[id="${decodeURIComponent(u.hash.slice(1))}"]`).length)failures.push(`${route}: broken anchor ${href}`)}});
  pages.push({route,title,description,canonical,words:$('main').text().split(/\s+/).length});
 }
 const sitemap=load(fs.readFileSync('out/sitemap.xml','utf8'),{xmlMode:true});const sitemapUrls=sitemap('loc').map((_,e)=>sitemap(e).text()).get();for(const p of pages)if(!sitemapUrls.includes(p.canonical))failures.push(`Missing sitemap entry ${p.route}`);
-const result={checked:'2026-12-09',pages:pages.length,linksChecked:links,jsonLdBlocks:schemas,sitemapUrls:sitemapUrls.length,failures,pageInventory:pages};fs.writeFileSync('audit/export-check.json',JSON.stringify(result,null,2));console.log(JSON.stringify({...result,pageInventory:undefined},null,2));if(failures.length)process.exitCode=1;
+if(new Set(sitemapUrls).size!==sitemapUrls.length)failures.push('Duplicate sitemap URLs');
+for(const url of sitemapUrls)if(!pages.some(page=>page.canonical===url))failures.push(`Sitemap URL does not match a content page: ${url}`);
+const result={checked:'2026-12-10',pages:pages.length,linksChecked:links,jsonLdBlocks:schemas,sitemapUrls:sitemapUrls.length,failures,pageInventory:pages};fs.writeFileSync('audit/export-check.json',JSON.stringify(result,null,2));console.log(JSON.stringify({...result,pageInventory:undefined},null,2));if(failures.length)process.exitCode=1;
